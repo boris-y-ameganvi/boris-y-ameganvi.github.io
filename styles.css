@@ -1194,6 +1194,29 @@ a:hover { color: var(--navy); }
 .intl-more ul { margin: 0; padding: 0 0 0 1.1rem; }
 .intl-more li { margin: 0 0 0.4rem; }
 
+.intl-craiova {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+.intl-craiova h3 {
+  margin: 0 0 0.6rem;
+  font-size: 0.95rem;
+  color: var(--navy);
+  font-weight: 600;
+}
+.intl-craiova > p { margin: 0 0 1rem; }
+.craiova-thumbs { margin-top: 0.15rem; }
+.craiova-thumbs img {
+  aspect-ratio: auto;
+  height: auto;
+  object-fit: contain;
+  background: transparent;
+}
+@media (max-width: 879px) {
+  .craiova-thumbs { grid-template-columns: 1fr 1fr; }
+}
+
 /* Way of working */
 .work-grid {
   display: grid;
