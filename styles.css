@@ -1214,7 +1214,7 @@ a:hover { color: var(--navy); }
   margin-top: 0.35rem;
 }
 @media (min-width: 880px) {
-  .craiova-gallery { grid-template-columns: repeat(3, 1fr); }
+  .craiova-gallery { gap: 1rem; }
 }
 .craiova-gallery button {
   appearance: none;
@@ -1249,9 +1249,9 @@ a:hover { color: var(--navy); }
   display: block;
   background: var(--bg-soft);
 }
-.craiova-gallery .portrait img { aspect-ratio: 3 / 4; object-position: center top; }
-.craiova-gallery .wide { grid-column: span 2; }
-.craiova-gallery .wide img { aspect-ratio: 16 / 9; object-position: center; }
+.craiova-gallery .portrait img { object-position: center top; }
+.craiova-gallery .wide { grid-column: 1 / -1; }
+.craiova-gallery .wide img { aspect-ratio: 1700 / 1980; object-position: center; }
 .craiova-gallery .cap {
   display: block;
   padding: 0.55rem 0.7rem 0.7rem;
