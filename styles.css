@@ -84,6 +84,8 @@
   --header-h: 4.5rem;
   --radius: 0.75rem;
   --space: clamp(1.5rem, 5vw, 3rem);
+  --page-pad-left: max(var(--space), env(safe-area-inset-left, 0px));
+  --page-pad-right: max(var(--space), env(safe-area-inset-right, 0px));
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -91,6 +93,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-h) + 1rem);
+  scroll-padding-bottom: calc(5.25rem + env(safe-area-inset-bottom, 0px));
 }
 
 body {
@@ -137,7 +140,9 @@ a:hover { color: var(--navy); }
   position: relative;
   max-width: var(--max);
   margin: 0 auto;
-  padding: 0 var(--space);
+  padding: 0 var(--page-pad-right);
+  padding-left: var(--page-pad-left);
+  padding-right: var(--page-pad-right);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -242,24 +247,51 @@ a:hover { color: var(--navy); }
 .site-nav a:hover { border-bottom-color: var(--accent); color: var(--navy); }
 
 @media (max-width: 1099px) {
-  .brand-name { display: none; }
+  .brand-name { display: block; font-size: 0.82rem; }
+  .brand-name span { display: none; }
+  .nav-btn {
+    min-height: 44px;
+    min-width: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.55rem 0.9rem;
+  }
+  .lang-switch a {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.45rem 0.5rem;
+    box-sizing: border-box;
+  }
+  .brand {
+    min-height: 44px;
+    min-width: 0;
+  }
   .site-nav {
     display: none;
     position: absolute;
+    left: 0;
     right: 0;
-    top: calc(100% + 0.5rem);
+    top: 100%;
     flex-direction: column;
     gap: 0;
     background: var(--bg);
     border: 1px solid var(--line);
-    border-radius: var(--radius);
-    box-shadow: 0 12px 32px rgba(10, 35, 66, 0.08);
-    padding: 0.5rem 0;
-    min-width: 14rem;
+    border-top: 0;
+    border-radius: 0 0 var(--radius) var(--radius);
+    box-shadow: 0 12px 32px rgba(10, 35, 66, 0.1);
+    padding: 0.35rem 0 0.5rem;
+    min-width: 0;
     z-index: 60;
   }
   .nav-cb:checked ~ .site-nav { display: flex; }
   .site-nav a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
     padding: 0.7rem 1.15rem;
     border-bottom: 0;
     font-weight: 400;
@@ -286,7 +318,9 @@ a:hover { color: var(--navy); }
 .wrap {
   max-width: var(--max);
   margin: 0 auto;
-  padding: 0 var(--space);
+  padding: 0 var(--page-pad-right);
+  padding-left: var(--page-pad-left);
+  padding-right: var(--page-pad-right);
 }
 .section {
   padding: clamp(4rem, 8vw, 6.5rem) 0;
@@ -325,7 +359,20 @@ a:hover { color: var(--navy); }
 
 /* Hero */
 .hero {
-  padding: clamp(3rem, 7vw, 5.5rem) 0 clamp(2.5rem, 5vw, 4rem);
+  /* Vertical + side padding. A shorthand like `padding: X 0 Y` would wipe
+     .wrap’s horizontal padding (the hero is <section class="hero wrap">). */
+  padding-top: clamp(3rem, 7vw, 5.5rem);
+  padding-bottom: clamp(2.5rem, 5vw, 4rem);
+  padding-left: var(--page-pad-left);
+  padding-right: var(--page-pad-right);
+}
+/* Desktop: keep the previous hero width (no extra side pad on .hero.wrap)
+   so the two-column layout and CTA row do not wrap differently. */
+@media (min-width: 800px) {
+  .hero {
+    padding-left: 0;
+    padding-right: 0;
+  }
 }
 .hero-grid {
   display: grid;
@@ -1167,9 +1214,12 @@ a:hover { color: var(--navy); }
 .intl-visits li { margin: 0 0 0.35rem; }
 .intl-thumbs {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-columns: 1fr 1fr;
   gap: 0.65rem;
   margin: 1.25rem 0 0;
+}
+@media (min-width: 700px) {
+  .intl-thumbs { grid-template-columns: 1fr 1fr 1fr; }
 }
 .intl-thumbs figure { margin: 0; }
 .intl-thumbs img {
@@ -1432,4 +1482,133 @@ a:hover { color: var(--navy); }
   font-weight: 400;
   font-size: 0.68rem;
   color: var(--muted);
+}
+
+
+/* Hero on phones: titles and CTAs centred, paragraph stays left-aligned. */
+@media (max-width: 799px) {
+  .hero-kicker,
+  .hero h1,
+  .hero-role,
+  .hero-sub { text-align: center; }
+  .hero-pitch { text-align: left; }
+  .hero-actions { justify-content: center; }
+}
+
+/* —— Mobile refinements (v7.2) —— */
+html { overflow-x: clip; }
+
+p, li, .cap, .cert-badge, .lightbox p, figcaption {
+  overflow-wrap: break-word;
+}
+a[href^="mailto:"],
+a[href^="http"] {
+  overflow-wrap: anywhere;
+}
+
+body:has(.lightbox.is-open) {
+  overflow: hidden;
+}
+body:has(.lightbox.is-open) .site-header {
+  visibility: hidden;
+}
+
+@media (max-width: 1099px) {
+  .btn {
+    min-height: 44px;
+  }
+  .gal-filter {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    padding: 0.6rem 0.95rem;
+  }
+  .site-footer a {
+    display: inline-flex;
+    align-items: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0.35rem 0.2rem;
+  }
+  .cert-badge {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 699px) {
+  .section { padding: 3.1rem 0; }
+  .section-title { margin-bottom: 1.65rem; }
+  .hero {
+    padding-top: 1.35rem;
+    /* Extra bottom room so Safari’s floating toolbar does not cover the CTAs. */
+    padding-bottom: max(3rem, calc(5.25rem + env(safe-area-inset-bottom, 0px)));
+  }
+  .hero-grid { gap: 1.15rem; }
+  .photo-frame { width: min(12.75rem, 52vw); }
+  .hero-kicker { margin-bottom: 0.65rem; }
+  .hero-sub { margin-bottom: 1.05rem; }
+  .hero-pitch { margin-bottom: 1.25rem; }
+  .hero h1 { font-size: clamp(1.95rem, 8vw, 2.2rem); }
+  .contact-box { padding: 2.15rem 1.15rem 2.35rem; }
+  .contact-box .hero-actions { gap: 0.65rem; }
+  .contact-box .btn {
+    justify-content: center;
+  }
+  .craiova-gallery { gap: 0.65rem; }
+  .craiova-gallery .cap,
+  .gallery .cap,
+  .gallery figcaption {
+    font-size: 0.72rem;
+    padding: 0.45rem 0.55rem 0.55rem;
+  }
+  .partners {
+    grid-template-columns: 1fr;
+  }
+  .figures { gap: 0.75rem; }
+  .figures div { padding: 1.15rem 1rem 1.2rem; }
+  .lightbox {
+    z-index: 1000;
+    background: #07182d;
+    padding-top: max(3.35rem, calc(2.5rem + env(safe-area-inset-top, 0px)));
+    padding-bottom: max(3.6rem, calc(2.5rem + env(safe-area-inset-bottom, 0px)));
+    padding-left: max(0.7rem, env(safe-area-inset-left, 0px));
+    padding-right: max(0.7rem, env(safe-area-inset-right, 0px));
+  }
+  .lightbox img {
+    max-width: 100%;
+    max-height: min(72vh, calc(100vh - 9.5rem));
+  }
+  .lightbox p {
+    padding: 0 0.35rem;
+    font-size: 0.85rem;
+    margin: 0.7rem 0 0;
+  }
+  .lb-btn {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0.65rem 0.8rem;
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 0.4rem;
+  }
+  .lb-close { top: 0.55rem; right: 0.55rem; }
+  .lb-prev,
+  .lb-next {
+    top: auto;
+    bottom: 0.55rem;
+    transform: none;
+  }
+  .lb-prev { left: 0.55rem; }
+  .lb-next { right: 0.55rem; }
+}
+
+@media (max-width: 399px) {
+  .header-inner {
+    gap: 0.3rem 0.4rem;
+    flex-wrap: nowrap;
+  }
+  .brand { gap: 0.4rem; }
+  .brand-name { font-size: 0.75rem; }
+  .nav-btn { padding: 0.5rem 0.65rem; }
+  .lang-switch { margin-left: 0.1rem; flex-shrink: 0; }
 }
