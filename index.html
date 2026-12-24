@@ -40,7 +40,7 @@
   <link rel="preload" href="montserrat-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="photo.webp" as="image" type="image/webp" fetchpriority="high">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="v2.css">
+  <link rel="stylesheet" href="v3.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -65,7 +65,7 @@
         "name": "Boris AMEGANVI · Chef de projet Transformation digitale · Togo",
         "description": "Boris AMEGANVI, chef de projet en transformation digitale à Lomé Business School (Lomé, Togo). Gestion de projet, IA, communication et partenariats.",
         "inLanguage": "fr",
-        "dateModified": "2026-12-23T13:05:00+00:00",
+        "dateModified": "2026-12-24T11:00:00+00:00",
         "isPartOf": {
           "@id": "https://boris-y-ameganvi.github.io/#website"
         },
@@ -200,7 +200,7 @@
   }
   </script>
 </head>
-<body>
+<body class="v3">
   <a class="skip" href="#contenu">Aller au contenu</a>
   <header class="site-header">
     <div class="header-inner">
@@ -216,9 +216,10 @@
       <label for="nav-toggle" class="nav-btn">Menu</label>
       <nav class="site-nav" aria-label="Navigation principale">
         <a href="#apropos">À propos</a>
-        <a href="#realisations-cles">Réalisations</a>
-        <a href="#experiences">Parcours</a>
-        <a href="#presse">Presse & références</a>
+        <a href="#projets">Réalisations</a>
+        <a href="#creations">Créations</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#presse">Presse</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -226,275 +227,256 @@
 
   <main id="contenu">
     <div class="hero-band">
-    <section class="hero wrap" id="top">
-      <div class="hero-grid">
-        <div class="hero-photo">
-          <div class="photo-frame">
-            <picture>
-              <source type="image/webp" srcset="photo.webp">
-              <img src="photo.jpg" width="900" height="900" alt="Portrait professionnel de Boris AMEGANVI" fetchpriority="high">
-            </picture>
+      <section class="hero wrap" id="top">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-eyebrow"><span class="hero-kicker">Lomé, Togo</span><span class="hero-now"><span class="now-dot" aria-hidden="true"></span>En poste à Lomé Business School depuis 2022</span></p>
+            <h1>Boris AMEGANVI</h1>
+            <p class="hero-tagline">Je pilote la transformation digitale, de l’idée à l’impact</p>
+            <p class="hero-role">Responsable Projet &amp; IT Community Manager</p>
+            <p class="hero-sub">Responsable du programme Executive MBA · Lomé Business School</p>
+            <p class="hero-pitch">Programmes de formation, d’incubation et de communication digitale, auprès d’institutions, d’entreprises et de bailleurs internationaux, notamment <a class="nowrap" href="https://www.nepad.org/" rel="noopener noreferrer" target="_blank">AUDA-NEPAD</a> et <a href="https://www.entwicklungsbank.kfw.de/Internationale-Finanzierung/KfW-Entwicklungsbank/" rel="noopener noreferrer" target="_blank">KfW</a>.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projets">Voir mes réalisations</a>
+              <a class="btn btn-ghost" href="#contact">Me contacter</a>
+              <a class="btn btn-ghost btn-cv" href="CV_Boris_AMEGANVI_ATS_FR.pdf" download>Télécharger mon CV</a>
+            </div>
+            <ul class="hero-metrics" aria-label="Repères">
+              <li><strong>Plus de 6 ans</strong><span>d’expérience professionnelle</span></li>
+              <li><strong>+50&nbsp;%</strong><span>de croissance des indicateurs des réseaux de l’école, en 6 mois</span></li>
+              <li><strong>430</strong><span>bénéficiaires accompagnés sur SIFA – Togo Digital Hub</span></li>
+              <li><strong>6</strong><span>articles de recherche étudiants co-pilotés avec Tod’Aers Global Network</span></li>
+            </ul>
+          </div>
+          <div class="hero-photo">
+            <div class="photo-frame">
+              <picture>
+                <source type="image/webp" srcset="photo.webp">
+                <img src="photo.jpg" width="900" height="900" alt="Portrait professionnel de Boris AMEGANVI" fetchpriority="high">
+              </picture>
+            </div>
           </div>
         </div>
-        <div class="hero-copy">
-          <p class="hero-eyebrow"><span class="hero-kicker">Lomé, Togo</span><span class="hero-now"><span class="now-dot" aria-hidden="true"></span>En poste à Lomé Business School depuis 2022</span></p>
-          <h1>Boris AMEGANVI</h1>
-          <p class="hero-tagline">Je pilote la transformation digitale, de l’idée à l’impact</p>
-          <p class="hero-role">Responsable Projet &amp; IT Community Manager</p>
-          <p class="hero-sub">Responsable du programme Executive MBA · Lomé Business School</p>
-          <p class="hero-pitch">Des projets qui allient innovation, technologies numériques, formation et communication digitale, auprès d’institutions, d’entreprises et de bailleurs internationaux, notamment <a class="nowrap" href="https://www.nepad.org/" rel="noopener noreferrer" target="_blank">AUDA-NEPAD</a> et <a href="https://www.entwicklungsbank.kfw.de/Internationale-Finanzierung/KfW-Entwicklungsbank/" rel="noopener noreferrer" target="_blank">KfW</a>.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary btn-cv" href="CV_Boris_AMEGANVI_ATS_FR.pdf" download>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6zm0 2.5L18.5 10H14V5.5zM8 13h8v1.5H8V13zm0 3h8v1.5H8V16z"/></svg>
-              Télécharger mon CV
-            </a>
-            <a class="btn btn-ghost btn-works" href="#realisations-cles">Voir mes réalisations</a>
-          </div>
-          <ul class="hero-links" aria-label="Me contacter">
-            <li><a class="hero-link" href="https://www.linkedin.com/in/boris-ameganvi" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.26 2.37 4.26 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg> LinkedIn </a></li>
-            <li><a class="hero-link" href="mailto:boris.ameganvi@lomebs.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 3.2-8 5.2-8-5.2V6l8 5.2L20 6v1.2z"/></svg> Écrire un e-mail </a></li>
-            <li><a class="hero-link" href="tel:+22891270963"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.3 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.3 1.1L6.6 10.8z"/></svg> +228&nbsp;91&nbsp;27&nbsp;09&nbsp;63 </a></li>
-          </ul>
-        </div>
-      </div>
-    </section>
+      </section>
     </div>
-
-    <div class="figures-band">
-    <div class="wrap">
-      <div class="figures" role="group" aria-label="Repères">
-        <div><strong>Plus de 6 ans</strong><span>d’expérience professionnelle</span></div>
-        <div><strong>+50&nbsp;%</strong><span>de croissance des indicateurs des réseaux sociaux de l’école, en 6 mois</span></div>
-        <div><strong>430</strong><span>bénéficiaires accompagnés sur le programme SIFA – Togo Digital Hub</span></div>
-        <div><strong>6</strong><span>articles de recherche étudiants co-pilotés avec Tod’Aers Global Network</span></div>
-      </div>
-    </div>
-    </div>
-
-    <section class="section ov-section" id="realisations-cles">
-      <div class="wrap">
-        <p class="section-kicker">Sélection</p>
-        <h2 class="section-title">Réalisations clés</h2>
-        <div class="ov-grid reveal">
-          <a class="ov-card ov-metric" href="#etudes-de-cas">
-            <span class="ov-media ov-media-metric"><span class="ov-big">430</span><span class="ov-unit">bénéficiaires</span></span>
-            <span class="ov-body">
-              <span class="ov-meta">Depuis août 2024 · AUDA-NEPAD / KfW</span>
-              <span class="ov-title">SIFA – Togo Digital Hub</span>
-              <span class="ov-proof">Coordination d’appui de ce programme de formation au digital, d’environ 1,6&nbsp;M€, à Lomé, Kpalimé, Atakpamé, Sokodé, Kara et Dapaong.</span>
-              <span class="ov-go">Voir l’étude de cas <span aria-hidden="true">→</span></span>
-            </span>
-          </a>
-          <a class="ov-card ov-metric" href="#etudes-de-cas">
-            <span class="ov-media ov-media-metric"><span class="ov-big">Vainqueur</span><span class="ov-unit">de la phase togolaise</span></span>
-            <span class="ov-body">
-              <span class="ov-meta">2026 · Lomé Business School</span>
-              <span class="ov-title">Global Management Challenge Togo</span>
-              <span class="ov-proof">Formation et mentorat de l’équipe LBS vainqueur du GMC Togo, qualifiée pour la finale à Lagos.</span>
-              <span class="ov-go">Voir l’étude de cas <span aria-hidden="true">→</span></span>
-            </span>
-          </a>
-          <a class="ov-card ov-photo" href="#international">
-            <span class="ov-media ov-media-photo"><img src="maroc-2.webp" alt="" width="480" height="640" loading="lazy" style="object-position:50% 40%"></span>
-            <span class="ov-body">
-              <span class="ov-meta">Septembre 2025 et juin 2026 · KREACITY · Rabat</span>
-              <span class="ov-title">FEMMPACT II · Maroc</span>
-              <span class="ov-proof">Deux sessions à Rabat avec l’incubateur KREACITY, l’un des trois incubateurs togolais du programme.</span>
-              <span class="ov-go">Voir les photos <span aria-hidden="true">→</span></span>
-            </span>
-          </a>
-          <a class="ov-card ov-collage" href="#creations">
-            <span class="ov-media ov-media-collage" aria-hidden="true"><img src="visuel-classement-thumb.webp" alt="" loading="lazy"><img src="visuel-rentree-thumb.webp" alt="" loading="lazy"><img src="visuel-emba-fevrier-2027-thumb.webp" alt="" loading="lazy"></span>
-            <span class="ov-body">
-              <span class="ov-meta">Design &amp; communication · Lomé Business School</span>
-              <span class="ov-title">Créations visuelles pour LBS</span>
-              <span class="ov-proof">Visuels, flyers, brochures et supports de communication conçus pour l’école.</span>
-              <span class="ov-go">Voir la galerie <span aria-hidden="true">→</span></span>
-            </span>
-          </a>
-        </div>
-        <p class="ov-all"><a href="#projets">Toutes les réalisations →</a></p>
-      </div>
-    </section>
 
     <section class="section" id="apropos">
+      <span class="anchor-alias" id="expertises"></span>
+      <span class="anchor-alias" id="methode"></span>
+      <span class="anchor-alias" id="competences"></span>
       <div class="wrap">
         <p class="section-kicker">Profil</p>
-        <h2 class="section-title">À propos</h2>
-        <div class="about-grid reveal">
-          <div class="about-text">
-            <p>Responsable Projet &amp; IT Community Manager à <a href="https://lome-bs.com/" rel="noopener noreferrer" target="_blank">Lomé Business School</a> depuis janvier 2022, je pilote des programmes de formation, d’incubation et de transformation digitale. Je suis également Responsable du programme Executive MBA, mené avec Eklore Ed (France).</p>
-            <p>Je coordonne des programmes de compétences numériques et d’IA pour les jeunes et les commerçantes de marché, notamment avec la mairie du Golfe&nbsp;2, et j’apporte un appui au projet SIFA – Togo Digital Hub (Skills Initiative for Africa, AUDA-NEPAD / KfW).</p>
-            <p>Je conçois aussi les visuels, flyers et supports de communication de l’école, et j’en anime les réseaux sociaux avec une équipe étudiante de production de contenus. Diplômé en administration des systèmes et réseaux à l’Université de Lomé, je prépare un Master Management de projet et Transformation digitale à l’Université Senghor, en partenariat avec LBS. J’enseigne «&nbsp;Outils numériques &amp; efficacité professionnelle&nbsp;» en Bachelor 1 Management.</p>
-          </div>
-          <aside class="aside-card">
-            <h3>En bref</h3>
-            <ul>
+        <h2 class="section-title">À propos &amp; expertises</h2>
+        <div class="about-layout">
+          <div>
+            <p class="about-bio">Responsable Projet &amp; IT Community Manager à <a href="https://lome-bs.com/" rel="noopener noreferrer" target="_blank">Lomé Business School</a> depuis janvier 2022, je pilote des programmes de formation, d’incubation et de transformation digitale. Je suis également Responsable du programme Executive MBA, mené avec Eklore Ed (France), et j’apporte un appui au projet SIFA – Togo Digital Hub (AUDA-NEPAD / KfW). Je conçois les visuels de l’école et j’enseigne «&nbsp;Outils numériques &amp; efficacité professionnelle&nbsp;» en Bachelor 1 Management. Diplômé en administration des systèmes et réseaux à l’Université de Lomé, je prépare un Master Management de projet et Transformation digitale à l’Université Senghor, en partenariat avec LBS.</p>
+            <p class="about-bio" style="margin-top:0.85rem;">Français : maîtrise parfaite · Anglais : niveau intermédiaire · Éwé : langue maternelle. Je travaille dans un service de trois personnes, avec un enjeu de coordination tout au long de l’année.</p>
+            <ul class="about-meta">
               <li>Basé à Lomé, Togo</li>
-              <li>Lomé Business School</li>
-              <li>PMI Project Management Ready<sup>®</sup> (2026)</li>
+              <li>PMI Project Management Ready® (2026)</li>
               <li>Linux Essentials, LPI (2026)</li>
-              <li>Français, anglais (niveau intermédiaire), éwé</li>
-              <li><a href="mailto:boris.ameganvi@lomebs.com">boris.ameganvi@lomebs.com</a></li>
+              <li>Français, anglais, éwé</li>
             </ul>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-tint" id="expertises">
-      <div class="wrap">
-        <p class="section-kicker">Champs d’action</p>
-        <h2 class="section-title">Expertises</h2>
-        <div class="expertise-grid reveal">
-          <article class="exp-card">
-            <span class="exp-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="4" width="10" height="16" rx="1.6"/><path d="M9.2 4.5h5.6v2.4H9.2z"/><path d="M10 11.2h4M10 14.8h4"/></svg></span>
-            <h3>Gestion de projet</h3>
-            <p>Coordination, suivi-évaluation, due diligence et relation avec les bailleurs, de l’appui SIFA à l’organisation d’événements.</p>
-          </article>
-          <article class="exp-card">
-            <span class="exp-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.2 13.7 8.8l5.8.5-4.4 3.6 1.5 5.6L12 15.6l-4.6 3-1.5-5.6-4.4-3.6 5.8-.5L12 3.2z"/></svg></span>
-            <h3>Transformation digitale &amp; IA</h3>
-            <p>Programmes de compétences numériques et d’IA, enseignement des outils ChatGPT, Copilot, Gemini et Claude.</p>
-          </article>
-          <article class="exp-card">
-            <span class="exp-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5.2 5h13.6A1.7 1.7 0 0 1 20.5 6.7v8.1a1.7 1.7 0 0 1-1.7 1.7H9.2L4.8 20v-3.5H5.2A1.7 1.7 0 0 1 3.5 14.8V6.7A1.7 1.7 0 0 1 5.2 5z"/></svg></span>
-            <h3>Communication &amp; community management</h3>
-            <p>Animation des comptes de l’école et coordination d’une équipe étudiante de contenus, avec analyse de performance.</p>
-          </article>
-          <article class="exp-card">
-            <span class="exp-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19.2 6.3 14.8 16.7 4.4l3 3-10.4 10.4L5 19.2z"/><path d="M14.9 6.2 17.8 9.1"/></svg></span>
-            <h3>Design graphique</h3>
-            <p>Conception de visuels, flyers et affiches pour les campagnes et événements de Lomé Business School (Photoshop, Illustrator, Canva).</p>
-          </article>
-          <article class="exp-card">
-            <span class="exp-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.2h6.4a2 2 0 0 1 2 2v11.2a2.4 2.4 0 0 0-2.1-1.1H4V5.2z"/><path d="M20 5.2h-6.4a2 2 0 0 0-2 2v11.2a2.4 2.4 0 0 1 2.1-1.1H20V5.2z"/></svg></span>
-            <h3>Formation &amp; pédagogie</h3>
-            <p>Cours en Bachelor 1 Management, formations professionnelles, mentorat d’équipes étudiantes et coaching de porteurs de projets.</p>
-          </article>
-          <article class="exp-card">
-            <span class="exp-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="7.2" cy="8" r="3.1"/><circle cx="16.8" cy="16" r="3.1"/><path d="M9.6 10.2 14.4 13.8"/></svg></span>
-            <h3>Partenariats &amp; relations entreprises</h3>
-            <p>Travail avec des collectivités, des entreprises, des incubateurs et des bailleurs, au Togo et à l’international.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="community">
-      <div class="wrap">
-        <p class="section-kicker">Réseaux sociaux</p>
-        <h2 class="section-title">Community management</h2>
-        <div class="cm-panel reveal">
-          <div class="cm-kpi">
-            <strong>+50&nbsp;<span>%</span></strong>
-            <em>en 6 mois</em>
-            <p>Croissance des indicateurs des réseaux de l’école</p>
+            <ul class="skill-tags" aria-label="Outils et compétences">
+              <li>Suivi-évaluation</li>
+              <li>Due diligence</li>
+              <li>ChatGPT, Copilot, Gemini, Claude</li>
+              <li>TikTok, Instagram, LinkedIn</li>
+              <li>Photoshop, Illustrator, Canva</li>
+              <li>Microsoft 365, SharePoint</li>
+              <li>Windows Server, Cisco</li>
+            </ul>
           </div>
-          <div class="cm-copy">
-            <p>Comptes Instagram et TikTok de l’école créés et développés de zéro, de bout en bout. En 2021, comme Chargé IT &amp; Community Manager, j’ai conçu les visuels, mis en place et animé les comptes de l’école (Instagram, TikTok, Facebook et LinkedIn).</p>
-            <p>Depuis 2022, je constitue et coordonne une équipe étudiante de production de contenus. Je conçois les supports graphiques (flyers, affiches), j’analyse les performances et j’ajuste la stratégie.</p>
-            <p>Le CV fait état d’une croissance de <strong>+50&nbsp;%</strong> des indicateurs en 6 mois, sur trois dimensions suivies ensemble&nbsp;: les abonnés, le taux d’engagement et la portée des publications. Les chiffres par réseau n’y sont pas détaillés.</p>
-            <ul class="cm-scope">
-              <li>Abonnés</li>
-              <li>Taux d’engagement</li>
-              <li>Portée des publications</li>
-            </ul>
-            <ul class="networks" aria-label="Réseaux animés">
-              <li>TikTok</li>
-              <li>Instagram</li>
-              <li>LinkedIn</li>
-              <li>Facebook</li>
-              <li>WhatsApp</li>
-            </ul>
+          <div class="pillar-grid">
+            <article class="pillar">
+              <h3>Gestion de projet</h3>
+              <p>Coordination, suivi-évaluation, due diligence et relation avec les bailleurs, de l’appui SIFA à l’organisation d’événements.</p>
+            </article>
+            <article class="pillar">
+              <h3>Transformation digitale &amp; IA</h3>
+              <p>Programmes de compétences numériques et d’IA, et enseignement de ChatGPT, Copilot, Gemini et Claude.</p>
+            </article>
+            <article class="pillar">
+              <h3>Communication &amp; design</h3>
+              <p>Animation des comptes de l’école, équipe étudiante de contenus, visuels, flyers et affiches pour LBS.</p>
+            </article>
+            <article class="pillar">
+              <h3>Formation &amp; pédagogie</h3>
+              <p>Cours en Bachelor 1 Management, formations professionnelles, mentorat d’équipes et coaching de porteurs de projets.</p>
+            </article>
+            <article class="pillar">
+              <h3>Partenariats</h3>
+              <p>Travail avec des collectivités, des entreprises, des incubateurs et des bailleurs, au Togo et à l’international.</p>
+            </article>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section-warm" id="creations">
+    <section class="section section-tint" id="projets">
+      <span class="anchor-alias" id="realisations-cles"></span>
+      <span class="anchor-alias" id="community"></span>
+      <span class="anchor-alias" id="etudes-de-cas"></span>
+      <div class="wrap">
+        <p class="section-kicker">Sélection</p>
+        <h2 class="section-title">Réalisations &amp; études de cas</h2>
+        <p class="section-lead">Six projets phares. Ouvrez une carte pour le contexte, le rôle, les actions et les résultats déjà publiés.</p>
+        <div class="filter-row" role="group" aria-label="Filtrer les réalisations">
+          <button type="button" class="filter-pill is-active" data-project-filter="tous" aria-pressed="true">Tous</button>
+          <button type="button" class="filter-pill" data-project-filter="gestion" aria-pressed="false">Gestion de projet</button>
+          <button type="button" class="filter-pill" data-project-filter="digital" aria-pressed="false">Digital &amp; IA</button>
+          <button type="button" class="filter-pill" data-project-filter="international" aria-pressed="false">International</button>
+          <button type="button" class="filter-pill" data-project-filter="communication" aria-pressed="false">Communication &amp; Design</button>
+        </div>
+        <div class="project-grid">
+          <article class="project-card" data-cats="gestion digital">
+            <p class="card-meta">Depuis août 2024 · AUDA-NEPAD / KfW</p>
+            <h3>SIFA – Togo Digital Hub</h3>
+            <p>Coordination d’appui de ce programme de formation au digital, d’environ 1,6&nbsp;M€, dans six villes du Togo.</p>
+            <p class="project-metric">430 bénéficiaires</p>
+            <button type="button" class="project-open" data-open-case="case-sifa">Voir l’étude de cas <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="project-card" data-cats="gestion international">
+            <p class="card-meta">2026 · Lomé Business School</p>
+            <h3>Global Management Challenge Togo</h3>
+            <p>Formation et mentorat de l’équipe LBS vainqueur du GMC Togo, qualifiée pour la finale à Lagos.</p>
+            <p class="project-metric">Vainqueur de la phase togolaise</p>
+            <button type="button" class="project-open" data-open-case="case-gmc">Voir l’étude de cas <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="project-card" data-cats="international gestion">
+            <p class="card-meta">Sept. 2025 et juin 2026 · Rabat</p>
+            <h3>FEMMPACT II · Maroc</h3>
+            <p>Deux sessions avec KREACITY, l’un des trois incubateurs togolais du programme AMCI, GIZ et UM6P.</p>
+            <p class="project-metric">2 certificats de participation</p>
+            <button type="button" class="project-open" data-open-case="case-femmpact">Voir l’étude de cas <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="project-card" data-cats="digital">
+            <p class="card-meta">2024 – 2026 · Mairie du Golfe 2</p>
+            <h3>Compétences numériques et IA</h3>
+            <p>Formations gratuites auprès des jeunes et des commerçantes de marché, dont Impact Digital.</p>
+            <p class="project-metric">Plus de 180 apprenants en 2026</p>
+            <button type="button" class="project-open" data-open-case="case-golfe">Voir l’étude de cas <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="project-card" data-cats="communication">
+            <p class="card-meta">Depuis 2021 · Lomé Business School</p>
+            <h3>Réseaux sociaux de LBS</h3>
+            <p>Instagram et TikTok créés de zéro, puis animation avec une équipe étudiante de contenus.</p>
+            <p class="project-metric">+50&nbsp;% des indicateurs en 6 mois</p>
+            <button type="button" class="project-open" data-open-case="case-social">Voir l’étude de cas <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="project-card" data-cats="gestion">
+            <p class="card-meta">Depuis 2024 · LBS &amp; Eklore Ed</p>
+            <h3>Executive MBA</h3>
+            <p>Recrutement, suivi des apprenants et coordination pédagogique avec des professeurs internationaux et locaux.</p>
+            <p class="project-metric">Cohorte 2025 : 10 dirigeants</p>
+            <button type="button" class="project-open" data-open-case="case-emba">Voir l’étude de cas <span aria-hidden="true">→</span></button>
+          </article>
+        </div>
+        <div class="more-projects">
+          <button type="button" class="btn btn-ghost" id="more-projects" aria-expanded="false" aria-controls="more-projects-panel" data-more="Voir tous les projets" data-less="Masquer les autres projets">Voir tous les projets</button>
+          <div id="more-projects-panel" hidden>
+            <ul class="compact-projects">
+              <li>
+                <strong>Incubateur LBS KREACITY</strong>
+                <span>Depuis 2022 : 3 projets mis sur le marché ; équipes lauréates de Google CSquared Woézon, Le Flambeau et Togo IT Days.</span>
+                <button type="button" data-open-case="case-kreacity">Voir le détail →</button>
+              </li>
+              <li>
+                <strong>Recherche étudiante LBS × TGN</strong>
+                <span>Six articles co-pilotés avec Tod’Aers Global Network, en cours de publication.</span>
+                <button type="button" data-open-case="case-tgn">Voir le détail →</button>
+              </li>
+              <li>
+                <strong>Tournées nationales d’orientation</strong>
+                <span>Impact Digital, 2023 – 2025. En mai 2025 : 5 villes, 18 écoles et plus de 2&nbsp;500 lycéens.</span>
+                <button type="button" data-open-case="case-tournees">Voir le détail →</button>
+              </li>
+              <li>
+                <strong>INTELO, SEIC et Inside LBS</strong>
+                <span>INTELO depuis 2021 : plus de 350 étudiants devant plus de 50 entreprises.</span>
+                <button type="button" data-open-case="case-intelo">Voir le détail →</button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="creations">
       <div class="wrap">
         <p class="section-kicker">Design &amp; communication</p>
-        <h2 class="section-title">Créations visuelles &amp; supports de com</h2>
-        <p class="gallery-intro">Je conçois des visuels, flyers, brochures et supports de communication pour Lomé Business School, et j’en assure le déploiement sur les réseaux sociaux. Une sélection de campagnes, d’affiches et de pages de brochure, dans des styles et des thématiques variés — photo plein cadre, éditorial ou typographique.</p>
-        <div class="gallery-filters" role="group" aria-label="Filtrer les visuels par thématique">
-          <button type="button" class="gal-filter is-active" data-filter="tous" aria-pressed="true">Tous</button>
-          <button type="button" class="gal-filter" data-filter="vie-etudiante" aria-pressed="false">Rentrée &amp; vie étudiante</button>
-          <button type="button" class="gal-filter" data-filter="admissions" aria-pressed="false">Admissions</button>
-          <button type="button" class="gal-filter" data-filter="evenements" aria-pressed="false">Événements</button>
-          <button type="button" class="gal-filter" data-filter="programmes" aria-pressed="false">Programmes &amp; corps professoral</button>
-          <button type="button" class="gal-filter" data-filter="institutionnel" aria-pressed="false">Institutionnel</button>
-        </div>
-        <div class="gallery reveal" id="galerie">
-          <button type="button" data-theme="vie-etudiante" data-full="visuel-rentree.webp" data-caption="Visuel de rentrée « Excellente Rentrée à Tous les Élèves ! » : photographie d’étudiants LBS et message de bonne année scolaire.">
-            <img src="visuel-rentree-thumb.webp" width="720" height="720" alt="Visuel LBS Excellente Rentrée à Tous les Élèves, photographie d’étudiants" loading="lazy">
-            <span class="cap"><span class="cap-style">Photo plein cadre</span>Excellente rentrée</span>
-          </button>
-          <button type="button" data-theme="programmes" data-full="visuel-corps-professoral.webp" data-caption="Visuel « Un Corps Professoral International » : photographie de cours et arguments « Pourquoi choisir LBS ? ».">
-            <img src="visuel-corps-professoral-thumb.webp" width="720" height="720" alt="Visuel LBS Un Corps Professoral International, Pourquoi choisir LBS" loading="lazy">
-            <span class="cap"><span class="cap-style">Éditorial</span>Un corps professoral international</span>
-          </button>
-          <button type="button" data-theme="admissions" data-full="visuel-meritez-le-meilleur.webp" data-caption="Campagne « Vous méritez le meilleur » : stage dès la 1re année, PC offert, séjour linguistique à Accra et incubateur de projets.">
-            <img src="visuel-meritez-le-meilleur-thumb.webp" width="720" height="720" alt="Visuel de campagne LBS, Vous méritez le meilleur" loading="lazy">
-            <span class="cap"><span class="cap-style">Photo plein cadre</span>Vous méritez le meilleur</span>
-          </button>
-          <button type="button" data-theme="vie-etudiante" data-full="visuel-une-annee-lbs.webp" data-caption="Affiche « Une année à LBS » : activités extra-académiques et vie associative (INTELO, coaching, Les KM en couleur, bal de fin d’année).">
-            <img src="visuel-une-annee-lbs-thumb.webp" width="507" height="720" alt="Affiche Une année à LBS, vie associative et activités extra-académiques" loading="lazy">
-            <span class="cap"><span class="cap-style">Éditorial</span>Une année à LBS</span>
-          </button>
-          <button type="button" data-theme="institutionnel" data-full="visuel-classement.webp" data-caption="Post de célébration du classement Jeune Afrique : LBS, 1re Business School au Togo.">
+        <h2 class="section-title">Créations visuelles</h2>
+        <p class="section-lead">Visuels, flyers, brochures et supports conçus pour Lomé Business School. Six pièces en avant, le reste à la demande.</p>
+        <div class="gallery" id="galerie">
+          <button type="button" data-full="visuel-classement.webp" data-caption="Post de célébration du classement Jeune Afrique : LBS, 1re Business School au Togo.">
             <img src="visuel-classement-thumb.webp" width="720" height="720" alt="Visuel Classement Jeune Afrique, 1re Business School au Togo" loading="lazy">
             <span class="cap"><span class="cap-style">Typographique</span>Classement Jeune Afrique</span>
           </button>
-          <button type="button" data-theme="programmes" data-full="visuel-emba-pourquoi.webp" data-caption="Affiche Executive MBA LBS × Eklore Ed — Pourquoi et pour qui.">
-            <img src="visuel-emba-pourquoi-thumb.webp" width="509" height="720" alt="Affiche Executive MBA LBS et Eklore Ed, volets Pourquoi et Pour qui" loading="lazy">
-            <span class="cap"><span class="cap-style">Éditorial</span>Executive MBA — Pourquoi / Pour qui</span>
+          <button type="button" data-full="visuel-rentree.webp" data-caption="Visuel de rentrée « Excellente Rentrée à Tous les Élèves ! » : photographie d’étudiants LBS et message de bonne année scolaire.">
+            <img src="visuel-rentree-thumb.webp" width="720" height="720" alt="Visuel LBS Excellente Rentrée à Tous les Élèves, photographie d’étudiants" loading="lazy">
+            <span class="cap"><span class="cap-style">Photo plein cadre</span>Excellente rentrée</span>
           </button>
-          <button type="button" data-theme="evenements" data-full="visuel-masterclass-ntumba.webp" data-caption="Affiche de la masterclass « Faire carrière dans les organismes internationaux et les banques multilatérales », avec Manuel NTUMBA.">
-            <img src="visuel-masterclass-ntumba-thumb.webp" width="720" height="720" alt="Affiche de la masterclass avec Manuel NTUMBA" loading="lazy">
-            <span class="cap"><span class="cap-style">Typographique</span>Masterclass Manuel NTUMBA</span>
+          <button type="button" data-full="visuel-meritez-le-meilleur.webp" data-caption="Campagne « Vous méritez le meilleur » : stage dès la 1re année, PC offert, séjour linguistique à Accra et incubateur de projets.">
+            <img src="visuel-meritez-le-meilleur-thumb.webp" width="720" height="720" alt="Visuel de campagne LBS, Vous méritez le meilleur" loading="lazy">
+            <span class="cap"><span class="cap-style">Photo plein cadre</span>Vous méritez le meilleur</span>
           </button>
-          <button type="button" class="wide" data-theme="institutionnel" data-full="visuel-brochure-ancrage.webp" data-caption="Page de brochure « Un ancrage à Lomé. Une ouverture internationale. » : partenaires universitaires et chiffres clés de l’école.">
+          <button type="button" data-full="visuel-une-annee-lbs.webp" data-caption="Affiche « Une année à LBS » : activités extra-académiques et vie associative.">
+            <img src="visuel-une-annee-lbs-thumb.webp" width="507" height="720" alt="Affiche Une année à LBS, vie associative et activités extra-académiques" loading="lazy">
+            <span class="cap"><span class="cap-style">Éditorial</span>Une année à LBS</span>
+          </button>
+          <button type="button" data-full="visuel-corps-professoral.webp" data-caption="Visuel « Un Corps Professoral International » : photographie de cours et arguments « Pourquoi choisir LBS ? ».">
+            <img src="visuel-corps-professoral-thumb.webp" width="720" height="720" alt="Visuel LBS Un Corps Professoral International, Pourquoi choisir LBS" loading="lazy">
+            <span class="cap"><span class="cap-style">Éditorial</span>Un corps professoral international</span>
+          </button>
+          <button type="button" data-full="visuel-brochure-ancrage.webp" data-caption="Page de brochure « Un ancrage à Lomé. Une ouverture internationale. »">
             <img src="visuel-brochure-ancrage-thumb.webp" width="720" height="507" alt="Page de brochure LBS, Un ancrage à Lomé, une ouverture internationale" loading="lazy">
             <span class="cap"><span class="cap-style">Éditorial</span>Brochure — Ancrage et ouverture</span>
           </button>
-          <button type="button" class="gallery-extra" data-theme="vie-etudiante" data-full="visuel-parcours-carriere.webp" data-caption="Affiche « Parcours carrière » : études à LBS, séjour linguistique, stage et poursuites en Europe.">
+          <button type="button" class="gallery-extra" data-full="visuel-emba-pourquoi.webp" data-caption="Affiche Executive MBA LBS × Eklore Ed — Pourquoi et pour qui.">
+            <img src="visuel-emba-pourquoi-thumb.webp" width="509" height="720" alt="Affiche Executive MBA LBS et Eklore Ed, volets Pourquoi et Pour qui" loading="lazy">
+            <span class="cap"><span class="cap-style">Éditorial</span>Executive MBA — Pourquoi / Pour qui</span>
+          </button>
+          <button type="button" class="gallery-extra" data-full="visuel-masterclass-ntumba.webp" data-caption="Affiche de la masterclass avec Manuel NTUMBA.">
+            <img src="visuel-masterclass-ntumba-thumb.webp" width="720" height="720" alt="Affiche de la masterclass avec Manuel NTUMBA" loading="lazy">
+            <span class="cap"><span class="cap-style">Typographique</span>Masterclass Manuel NTUMBA</span>
+          </button>
+          <button type="button" class="gallery-extra" data-full="visuel-parcours-carriere.webp" data-caption="Affiche « Parcours carrière » : études à LBS, séjour linguistique, stage et poursuites en Europe.">
             <img src="visuel-parcours-carriere-thumb.webp" width="507" height="720" alt="Affiche Parcours carrière de Lomé Business School" loading="lazy">
             <span class="cap"><span class="cap-style">Éditorial</span>Parcours carrière</span>
           </button>
-          <button type="button" class="gallery-extra" data-theme="evenements" data-full="visuel-impact-digital.webp" data-caption="Impact Digital – Les Semaines du Bachelier, formation gratuite (IA, robotique, web, Office, anglais).">
+          <button type="button" class="gallery-extra" data-full="visuel-impact-digital.webp" data-caption="Impact Digital – Les Semaines du Bachelier, formation gratuite.">
             <img src="visuel-impact-digital-thumb.webp" width="720" height="720" alt="Affiche Impact Digital, Les Semaines du Bachelier" loading="lazy">
-            <span class="cap"><span class="cap-style">Typographique</span>Impact Digital — Semaines du Bachelier</span>
+            <span class="cap"><span class="cap-style">Typographique</span>Impact Digital</span>
           </button>
-          <button type="button" class="wide gallery-extra" data-theme="programmes" data-full="visuel-brochure-formations.webp" data-caption="Page de brochure « Des formations. Un projet à votre mesure. » : programmes Bachelor, Master et Executive MBA, et contacts de l’école.">
+          <button type="button" class="gallery-extra" data-full="visuel-brochure-formations.webp" data-caption="Page de brochure « Des formations. Un projet à votre mesure. »">
             <img src="visuel-brochure-formations-thumb.webp" width="720" height="507" alt="Page de brochure LBS, Des formations, un projet à votre mesure" loading="lazy">
-            <span class="cap"><span class="cap-style">Éditorial</span>Brochure — Formations et contacts</span>
+            <span class="cap"><span class="cap-style">Éditorial</span>Brochure — Formations</span>
           </button>
-          <button type="button" class="gallery-extra" data-theme="admissions" data-full="visuel-emba-admission.webp" data-caption="Affiche Executive MBA LBS × Eklore Ed — Processus d’admission et modules.">
+          <button type="button" class="gallery-extra" data-full="visuel-emba-admission.webp" data-caption="Affiche Executive MBA — Processus d’admission et modules.">
             <img src="visuel-emba-admission-thumb.webp" width="509" height="720" alt="Affiche Executive MBA, processus d’admission et modules de formation" loading="lazy">
             <span class="cap"><span class="cap-style">Éditorial</span>Executive MBA — Admission</span>
           </button>
-          <button type="button" class="gallery-extra" data-theme="admissions" data-full="visuel-emba-fevrier-2027.webp" data-caption="Campagne E-MBA, admission en cours pour février 2027, LBS × Eklore Ed.">
+          <button type="button" class="gallery-extra" data-full="visuel-emba-fevrier-2027.webp" data-caption="Campagne E-MBA, admission en cours pour février 2027.">
             <img src="visuel-emba-fevrier-2027-thumb.webp" width="720" height="720" alt="Visuel de campagne E-MBA, admission février 2027" loading="lazy">
             <span class="cap"><span class="cap-style">Photo plein cadre</span>E-MBA — Admission février 2027</span>
           </button>
-          <button type="button" class="gallery-extra" data-theme="evenements" data-full="visuel-digital-academy.webp" data-caption="Affiche Digital Academy, formation gratuite aux compétences numériques, LBS × Group Vivendi Africa Togo.">
+          <button type="button" class="gallery-extra" data-full="visuel-digital-academy.webp" data-caption="Affiche Digital Academy, LBS × Group Vivendi Africa Togo.">
             <img src="visuel-digital-academy-thumb.webp" width="720" height="720" alt="Affiche Digital Academy, LBS et Group Vivendi Africa Togo" loading="lazy">
-            <span class="cap"><span class="cap-style">Typographique</span>Digital Academy — GVA Togo</span>
+            <span class="cap"><span class="cap-style">Typographique</span>Digital Academy</span>
           </button>
-          <button type="button" class="gallery-extra" data-theme="evenements" data-full="visuel-impact-digital-ateliers.webp" data-caption="Affiche Impact Digital (édition ateliers) : web, Pack Office, anglais, fibre, IA et énergie solaire, avec ATD, NETIS et GVA.">
+          <button type="button" class="gallery-extra" data-full="visuel-impact-digital-ateliers.webp" data-caption="Affiche Impact Digital, ateliers avec ATD, NETIS et GVA.">
             <img src="visuel-impact-digital-ateliers-thumb.webp" width="720" height="720" alt="Affiche Impact Digital, ateliers pratiques avec ATD, NETIS et GVA" loading="lazy">
-            <span class="cap"><span class="cap-style">Éditorial</span>Impact Digital — Ateliers partenaires</span>
+            <span class="cap"><span class="cap-style">Éditorial</span>Impact Digital — Ateliers</span>
           </button>
-          <button type="button" class="gallery-extra" data-theme="institutionnel" data-full="visuel-whatsapp.webp" data-caption="Visuel d’invitation à la chaîne WhatsApp de Lomé Business School (actualités, événements, opportunités).">
+          <button type="button" class="gallery-extra" data-full="visuel-whatsapp.webp" data-caption="Visuel d’invitation à la chaîne WhatsApp de Lomé Business School.">
             <img src="visuel-whatsapp-thumb.webp" width="720" height="720" alt="Visuel Abonnez-vous à notre chaîne WhatsApp, Lomé Business School" loading="lazy">
             <span class="cap"><span class="cap-style">Typographique</span>Chaîne WhatsApp LBS</span>
           </button>
-          <button type="button" class="gallery-extra" data-theme="admissions" data-full="visuel-admissions-1.webp" data-caption="Campagne « Admissions en cours » de Lomé Business School (licence, master, concours d’entrée).">
+          <button type="button" class="gallery-extra" data-full="visuel-admissions-1.webp" data-caption="Campagne « Admissions en cours » de Lomé Business School.">
             <img src="visuel-admissions-1-thumb.webp" width="720" height="720" alt="Visuel Admissions en cours, version campus" loading="lazy">
             <span class="cap"><span class="cap-style">Photo plein cadre</span>Admissions en cours</span>
           </button>
-          <button type="button" class="gallery-extra" data-theme="evenements" data-full="visuel-masterclass-atchou.webp" data-caption="Affiche de la masterclass « Au-delà du code », avec Steven Kodjo ATCHOU, le 20 novembre 2026.">
+          <button type="button" class="gallery-extra" data-full="visuel-masterclass-atchou.webp" data-caption="Affiche de la masterclass « Au-delà du code », avec Steven Kodjo ATCHOU.">
             <img src="visuel-masterclass-atchou-thumb.webp" width="720" height="720" alt="Affiche de la masterclass Au-delà du code" loading="lazy">
             <span class="cap"><span class="cap-style">Typographique</span>Masterclass « Au-delà du code »</span>
           </button>
@@ -503,668 +485,231 @@
       </div>
     </section>
 
-    <section class="section" id="experiences">
+    <section class="section section-warm" id="parcours">
+      <span class="anchor-alias" id="experiences"></span>
+      <span class="anchor-alias" id="international"></span>
+      <span class="anchor-alias" id="formation"></span>
       <div class="wrap">
-        <p class="section-kicker">Parcours</p>
-        <h2 class="section-title">Expériences</h2>
-        <ol class="timeline reveal">
-          <li class="job">
-            <p class="job-dates">Janvier 2022 – aujourd’hui<br>Lomé, Togo</p>
-            <div>
-              <h3>Responsable Projet &amp; IT Community Manager</h3>
-              <p class="job-org">Lomé Business School (LBS) — aussi Responsable du programme Executive MBA (depuis 2024)</p>
-              <ul class="proof-chips" aria-label="Repères"><li>SIFA – Togo Digital Hub · 430 bénéficiaires</li><li>Executive MBA · cohorte 2025 : 10 dirigeants</li><li>Réseaux sociaux · +50 % en 6 mois</li></ul>
-              <ul>
-                <li>Depuis août 2024, coordination d’appui du programme SIFA – Togo Digital Hub (Skills Initiative for Africa, AUDA-NEPAD / KfW), d’environ 1,6&nbsp;M€, à Lomé, Kpalimé, Atakpamé, Sokodé, Kara et Dapaong. Due diligence et appui au marché de 430 ordinateurs portables pour 430 bénéficiaires (évaluation des offres en comité de 4 membres).</li>
-                <li>Coordination de l’Executive MBA (LBS &amp; Eklore Ed, France) : recrutement, suivi des apprenants et coordination pédagogique avec des professeurs internationaux et locaux. Cohorte 2025 : 10 dirigeants de secteurs variés.</li>
-                <li>Accompagnement et coaching des porteurs de projets de l’incubateur-accélérateur LBS KREACITY depuis 2022 : 3 projets mis sur le marché ; équipes étudiantes lauréates de Google CSquared Woézon, Le Flambeau – Smart Junior Entreprise et Togo IT Days.</li>
-                <li>Enseignement du cours «&nbsp;Outils numériques &amp; efficacité professionnelle&nbsp;» en Bachelor 1 Management (groupes A, B, C et D).</li>
-                <li>Conception de propositions commerciales et coordination de formations professionnelles et certifiantes, depuis 2022.</li>
-                <li>Animation d’une équipe étudiante de contenus (TikTok, Instagram, LinkedIn, Facebook, WhatsApp), conception graphique et ajustement de la stratégie : plus de 50&nbsp;% de croissance des indicateurs en 6 mois (abonnés, engagement, portée).</li>
-              </ul>
+        <p class="section-kicker">Trajectoire</p>
+        <h2 class="section-title">Parcours, international &amp; formation</h2>
+        <div class="path-grid">
+          <div>
+            <ol class="mini-timeline">
+              <li>
+                <p class="job-dates">Janvier 2022 – aujourd’hui · Lomé</p>
+                <h3>Responsable Projet &amp; IT Community Manager</h3>
+                <p>Lomé Business School — aussi Responsable du programme Executive MBA depuis 2024. Appui SIFA, formations numériques, incubateur KREACITY et réseaux de l’école.</p>
+              </li>
+              <li>
+                <p class="job-dates">Janvier 2021 – décembre 2021 · Lomé</p>
+                <h3>Chargé IT &amp; Community Manager</h3>
+                <p>Lomé Business School. Instagram et TikTok de l’école créés de zéro, SharePoint Microsoft 365 et support technique.</p>
+              </li>
+            </ol>
+            <details class="fold">
+              <summary>Voir les expériences précédentes (2020 et avant)</summary>
+              <ol class="mini-timeline">
+                <li>
+                  <p class="job-dates">Juin 2020 – décembre 2020</p>
+                  <h3>Chargé IT (stage)</h3>
+                  <p>Lomé Business School — gestion du parc informatique et support.</p>
+                </li>
+                <li>
+                  <p class="job-dates">Janvier 2020 – mai 2020</p>
+                  <h3>Formateur en maintenance et réseaux</h3>
+                  <p>IFAID Togo.</p>
+                </li>
+                <li>
+                  <p class="job-dates">2018 – 2019</p>
+                  <h3>Support technique &amp; assistant administrateur système (stage)</h3>
+                  <p>Moov Africa Togo — maintenance, étude DPM, routeurs et commutateurs Cisco.</p>
+                </li>
+              </ol>
+            </details>
+          </div>
+          <div class="path-card">
+            <p class="job-dates">International</p>
+            <h3>Erasmus+ · University of Craiova, décembre 2026</h3>
+            <p>Mobilité du personnel (KA171) aux International Partnership Days : IA dans l’enseignement supérieur, microcredentials et mobilité Erasmus+.</p>
+            <p><a href="Certificat_Erasmus_Craiova_AMEGANVI.pdf">Certificat de mobilité (PDF)</a></p>
+            <div class="craiova-mini">
+              <button type="button" data-full="craiova-01b.webp" data-caption="Remise du certificat, séance de clôture, 4 décembre 2026.">
+                <img src="craiova-01b.webp" width="1030" height="1200" alt="Boris AMEGANVI recevant le certificat de participation, University of Craiova" loading="lazy">
+              </button>
+              <button type="button" data-full="craiova-15.webp" data-caption="Prise de parole en session.">
+                <img src="craiova-15.webp" width="1200" height="800" alt="Boris AMEGANVI en train de parler pendant une session, University of Craiova" loading="lazy">
+              </button>
             </div>
-          </li>
-          <li class="job">
-            <p class="job-dates">Janvier 2021 – décembre 2021<br>Lomé, Togo</p>
-            <div>
-              <h3>Chargé IT &amp; Community Manager</h3>
-              <p class="job-org">Lomé Business School (LBS)</p>
-              <ul class="proof-chips" aria-label="Repères"><li>Instagram et TikTok de l’école créés de zéro</li></ul>
-              <ul>
-                <li>Support technique auprès du personnel.</li>
-                <li>Mise en place d’un espace collaboratif SharePoint (Microsoft 365) et d’un système automatisé de sauvegarde avec BackupPC.</li>
-                <li>Mise en place et animation des comptes de l’école (Instagram et TikTok, créés et développés de zéro, ainsi que Facebook et LinkedIn) et conception des visuels.</li>
-              </ul>
-            </div>
-          </li>
-          <li class="job-fold"><details class="fold fold-jobs"><summary>Voir les expériences précédentes (2020 et avant)</summary>
-          <ol class="timeline">
-          <li class="job">
-            <p class="job-dates">Juin 2020 – décembre 2020<br>Lomé, Togo</p>
-            <div>
-              <h3>Chargé IT (stage)</h3>
-              <p class="job-org">Lomé Business School (LBS)</p>
-              <ul>
-                <li>Gestion du parc informatique : maintenance des PC des étudiants, suivi chiffré des équipements IT et support technique auprès du personnel.</li>
-              </ul>
-            </div>
-          </li>
-          <li class="job">
-            <p class="job-dates">Janvier 2020 – mai 2020<br>Lomé, Togo</p>
-            <div>
-              <h3>Formateur en maintenance et réseaux informatiques</h3>
-              <p class="job-org">IFAID Togo (Institut de Formation et d’Appui aux Initiatives de Développement)</p>
-              <ul>
-                <li>Formations en maintenance et réseaux informatiques.</li>
-              </ul>
-            </div>
-          </li>
-          <li class="job">
-            <p class="job-dates">Sept. 2018 – déc. 2018<br>Fév. 2019 – mai 2019<br>Lomé, Togo</p>
-            <div>
-              <h3>Support technique &amp; assistant administrateur système (stage)</h3>
-              <p class="job-org">Moov Africa Togo (ex-Atlantique Telecom Togo / Moov Togo)</p>
-              <ul>
-                <li>Maintenance du parc informatique de la Direction générale et des agences de Lomé, et support technique aux utilisateurs.</li>
-                <li>Étude en vue du déploiement d’un système de protection des données avec System Center Data Protection Manager (DPM) sous Windows Server.</li>
-                <li>Appui aux administrateurs systèmes sur des mises à jour d’infrastructure, et configuration de routeurs et commutateurs Cisco.</li>
-              </ul>
-            </div>
-          </li>
-                  </ol></details></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="section section-tint" id="projets">
-      <div class="wrap">
-        <p class="section-kicker">Réalisations</p>
-        <h2 class="section-title">Projets &amp; réalisations</h2>
-        <div class="cards reveal">
-          <article class="card">
-            <p class="card-meta">Depuis août 2024 · AUDA-NEPAD / KfW</p>
-            <h3>SIFA – Togo Digital Hub</h3>
-            <p>Coordination d’appui de ce programme de formation au digital (Skills Initiative for Africa), d’environ 1,6&nbsp;M€, à Lomé, Kpalimé, Atakpamé, Sokodé, Kara et Dapaong.</p>
-            <ul>
-              <li>Mission de due diligence</li>
-              <li>Appui au marché de 430 ordinateurs portables pour 430 bénéficiaires</li>
-              <li>Évaluation des offres en comité de 4 membres</li>
-            </ul>
-          </article>
-          <article class="card">
-            <p class="card-meta">2024 – 2026 · Mairie du Golfe 2</p>
-            <h3>Compétences numériques et IA</h3>
-            <p>Programmes de formation gratuits auprès des jeunes et des commerçantes de marché.</p>
-            <ul>
-              <li>«&nbsp;100 Mamans Digitalisées&nbsp;» (mai 2025) : TikTok et conception visuelle avec Canva</li>
-              <li>Formation IA (août 2025) : plus de 100 jeunes</li>
-              <li>Impact Digital – Les Semaines du Bachelier (coordination depuis 4 ans), édition 2026 : plus de 180 apprenants formés, séance «&nbsp;IA &amp; Applications pratiques&nbsp;» de 3&nbsp;h, classe IA dédiée à la Mairie du Golfe&nbsp;2 (30 participants)</li>
-              <li>Édition 2024 (du 5 août au 4 septembre) : plus de 150 jeunes, 32 étudiants formateurs, ateliers avec l’Agence Togo Digital, Group Vivendi Africa et NETIS Group — rôle de coordinateur principal</li>
-            </ul>
-          </article>
-          <article class="card">
-            <p class="card-meta">Depuis 2024 · LBS &amp; Eklore Ed (France)</p>
-            <h3>Executive MBA</h3>
-            <p>Responsable du programme : recrutement, suivi des apprenants et coordination de la formation avec des professeurs internationaux et locaux. La cohorte 2025 compte 10 dirigeants issus de secteurs variés.</p>
-          </article>
-          <article class="card">
-            <p class="card-meta">Depuis 2022 · KREACITY</p>
-            <h3>Incubateur LBS KREACITY et Femmpact II</h3>
-            <p>Accompagnement des porteurs de projets : 3 projets mis sur le marché ; équipes étudiantes lauréates de Google CSquared Woézon, Le Flambeau – Smart Junior Entreprise et Togo IT Days. Avec KREACITY, LBS a été l’un des trois incubateurs togolais de Femmpact II, avec deux sessions au Maroc : formation des responsables d’incubateurs à Rabat en septembre 2025, puis retour en juin 2026 avec des femmes entrepreneures sélectionnées pour la «&nbsp;Résidence entrepreneuriale&nbsp;».</p>
-          </article>
-          <article class="card">
-            <p class="card-meta">2026 · GMC Togo</p>
-            <h3>Global Management Challenge</h3>
-            <p>Représentant de LBS pour ses 4 équipes au GMC Togo 2026 (phase nationale du 19 au 23 octobre, finale internationale à Lagos du 11 au 13 novembre). Formation et mentorat de l’équipe LBS vainqueur du GMC Togo, qualifiée pour la finale à Lagos.</p>
-          </article>
-          <article class="card">
-            <p class="card-meta">2026 · Tod’Aers Global Network</p>
-            <h3>Recherche étudiante LBS × TGN</h3>
-            <p>Co-pilotage, avec <a href="https://www.todaers.org/" rel="noopener noreferrer" target="_blank">Tod’Aers Global Network</a>, de six articles de recherche étudiants, en cours de publication : détection de deepfakes, phishing par SMS, jumeaux numériques en santé, UI/UX, intégration UEMOA-CEMAC et mutualisation logistique au Sahel.</p>
-          </article>
-          <article class="card">
-            <p class="card-meta">2023 – 2025</p>
-            <h3>Tournées nationales d’orientation</h3>
-            <p>Tournées d’orientation dans le cadre d’Impact Digital (février 2023, mars 2024 et mai 2025). En mars 2024 : 15 lycées et plus de 1&nbsp;500 lycéens. Du 12 au 17 mai 2025 : 5 villes (Kpalimé, Atakpamé, Sokodé, Kara et Dapaong), 18 écoles et plus de 2&nbsp;500 lycéens.</p>
-          </article>
-          <article class="card">
-            <p class="card-meta">Depuis 2021</p>
-            <h3>INTELO, SEIC et Inside LBS</h3>
-            <ul>
-              <li>INTELO, chaque année depuis 2021 : plus de 350 étudiants de toutes les universités de Lomé, devant plus de 50 entreprises</li>
-              <li>SEIC, depuis 2022 : coachs et experts du Togo, du Bénin, de Côte d’Ivoire, du Sénégal, de France, de Belgique et de Guinée</li>
-              <li>Journée portes ouvertes «&nbsp;Inside LBS&nbsp;», mars 2025</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="section section-warm" id="etudes-de-cas">
-      <div class="wrap">
-        <p class="section-kicker">Projets en détail</p>
-        <h2 class="section-title">Études de cas</h2>
-        <div class="cases reveal">
-          <article class="case-card">
-            <div class="case-head">
-            <h3>Global Management Challenge Togo</h3>
-            <p class="case-meta">2026 · <a href="https://globalmanagementchallenge.pt/" rel="noopener noreferrer" target="_blank">GMC</a> · Lomé Business School</p>
-            </div>
-            <div class="case-body">
-            <p class="case-result"><span class="case-result-label">Résultat</span> <span>L’équipe LBS a remporté la phase togolaise et s’est qualifiée pour la finale internationale à Lagos (11 – 13 novembre 2026).</span></p>
-            <details class="fold fold-case"><summary>Contexte, rôle et actions</summary>
-            <dl class="case-dl">
-              <dt>Contexte</dt>
-              <dd>Compétition internationale de gestion. Phase nationale du GMC Togo du 19 au 23 octobre 2026, finale internationale à Lagos du 11 au 13 novembre 2026.</dd>
-              <dt>Rôle</dt>
-              <dd>Représentant de Lomé Business School pour ses quatre équipes étudiantes.</dd>
-              <dt>Actions</dt>
-              <dd>Formation et mentorat de l’équipe LBS engagée sur la compétition.</dd>
-            </dl></details>
-            </div>
-          </article>
-          <article class="case-card">
-            <div class="case-head">
-            <h3>FEMMPACT II, de la formation des incubateurs à la Résidence entrepreneuriale des femmes entrepreneures</h3>
-            <p class="case-meta">Septembre 2025 et juin 2026 · <a href="https://lome-bs.com/kreacity/" rel="noopener noreferrer" target="_blank">KREACITY</a> · AMCI, GIZ, Social Innovation Lab de l’UM6P · Rabat</p>
-            </div>
-            <div class="case-body">
-            <p class="case-result"><span class="case-result-label">Résultat</span> <span>Deux certificats de participation, pour la session de septembre 2025 et pour la «&nbsp;Résidence entrepreneuriale&nbsp;» de juin 2026. Un post LinkedIn relatant la session de septembre 2025 a totalisé 17&nbsp;612 impressions. Les photographies de cette session sont présentées dans la section Expérience internationale.</span></p>
-            <details class="fold fold-case"><summary>Contexte, rôle et actions</summary>
-            <dl class="case-dl">
-              <dt>Contexte</dt>
-              <dd>Programme de renforcement de capacités FEMMPACT II, organisé par l’Agence Marocaine de Coopération Internationale (AMCI), la GIZ et le Social Innovation Lab de l’UM6P. Avec son incubateur KREACITY, Lomé Business School a été l’un des trois incubateurs togolais retenus.</dd>
-              <dt>Rôle</dt>
-              <dd>Représentation de LBS et de KREACITY lors de deux sessions à Rabat. Septembre 2025 (du 9 au 18) : formation des responsables d’incubateurs («&nbsp;Apprentissage collaboratif et échange d’expertises&nbsp;»). Juin 2026 (du 16 au 25) : retour avec des femmes entrepreneures sélectionnées, accompagnées pendant la «&nbsp;Résidence entrepreneuriale&nbsp;».</dd>
-              <dt>Actions</dt>
-              <dd>Session de septembre 2025 : déplacements à Rabat, Ben Guerir et Casablanca, et visites de <a href="https://www.startgate.ma/" rel="noopener noreferrer" target="_blank">StartGate</a>, du Social Innovation Lab de l’<a href="https://www.um6p.ma/" rel="noopener noreferrer" target="_blank">UM6P</a>, du <a href="https://www.greenenergypark.ma/" rel="noopener noreferrer" target="_blank">Green Energy Park</a>, de l’école <a href="https://1337.ma/" rel="noopener noreferrer" target="_blank">1337 Coding School</a>, de <a href="https://www.technopark.ma/" rel="noopener noreferrer" target="_blank">TECHNOPARK Maroc</a> (MITC) et d’<a href="https://alx-ventures.com/" rel="noopener noreferrer" target="_blank">ALX Ventures</a>.</dd>
-            </dl></details>
-            </div>
-          </article>
-          <article class="case-card">
-            <div class="case-head">
-            <h3>Programmes numériques et IA — Golfe 2 et SIFA</h3>
-            <p class="case-meta">2024 – 2026 · <a href="https://www.dagl.tg/communes/5-commune-du-golfe-2" rel="noopener noreferrer" target="_blank">Mairie du Golfe 2</a> · <a href="https://skillsafrica.org/" rel="noopener noreferrer" target="_blank">SIFA</a> – Togo Digital Hub (AUDA-NEPAD / KfW)</p>
-            </div>
-            <div class="case-body">
-            <p class="case-result"><span class="case-result-label">Résultat</span> <span>Formation IA d’août 2025 : plus de 100 jeunes. Impact Digital 2026 : plus de 180 apprenants formés, dont une classe IA de 30 personnes dédiée à la mairie. Édition 2024 (5 août – 4 septembre) : plus de 150 jeunes et 32 étudiants formateurs, avec un rôle de coordinateur principal. Programme SIFA : 430 bénéficiaires accompagnés, pour 430 ordinateurs portables.</span></p>
-            <details class="fold fold-case"><summary>Contexte, rôle et actions</summary>
-            <dl class="case-dl">
-              <dt>Contexte</dt>
-              <dd>Programmes de compétences numériques et d’IA menés avec la mairie du Golfe 2 (2024 – 2026), et appui au programme SIFA – Togo Digital Hub (Skills Initiative for Africa, AUDA-NEPAD / KfW) depuis août 2024, d’environ 1,6&nbsp;M€, à Lomé, Kpalimé, Atakpamé, Sokodé, Kara et Dapaong.</dd>
-              <dt>Rôle</dt>
-              <dd>Pilotage des formations conjointes avec la mairie, et coordination d’appui du programme SIFA (dont une mission de due diligence).</dd>
-              <dt>Actions</dt>
-              <dd>«&nbsp;100 Mamans Digitalisées&nbsp;» (mai 2025) : TikTok et Canva pour des commerçantes de marché ; formation IA (août 2025) ; Impact Digital – Les Semaines du Bachelier, programme que je coordonne depuis 4 ans ; édition 2026, avec une classe IA dédiée à la mairie ; édition 2024 (du 5 août au 4 septembre), en tant que coordinateur principal, avec des ateliers impliquant l’Agence Togo Digital, Group Vivendi Africa et NETIS Group. Sur SIFA : due diligence et appui au marché de 430 ordinateurs portables, avec évaluation des offres en comité de 4 membres.</dd>
-            </dl></details>
-            </div>
-          </article>
-          <article class="case-card">
-            <div class="case-head">
-            <h3>Comptes Instagram et TikTok de LBS, de zéro</h3>
-            <p class="case-meta">Depuis 2021 · Lomé Business School</p>
-            </div>
-            <div class="case-body">
-            <p class="case-result"><span class="case-result-label">Résultat</span> <span>Croissance de +50&nbsp;% des indicateurs des réseaux de l’école en 6 mois, sur trois dimensions suivies ensemble : abonnés, taux d’engagement et portée des publications. Les chiffres par réseau ne sont pas détaillés dans le CV.</span></p>
-            <details class="fold fold-case"><summary>Contexte, rôle et actions</summary>
-            <dl class="case-dl">
-              <dt>Contexte</dt>
-              <dd>Animation des réseaux sociaux de l’école et conception des supports de communication.</dd>
-              <dt>Rôle</dt>
-              <dd>En 2021, Chargé IT &amp; Community Manager : création et développement de bout en bout des comptes Instagram et TikTok de l’école, ainsi que l’animation de Facebook et LinkedIn. Depuis 2022, Responsable Projet &amp; IT Community Manager, avec le pilotage de la stratégie et d’une équipe étudiante.</dd>
-              <dt>Actions</dt>
-              <dd>Mise en place des comptes, conception des visuels, constitution et coordination d’une équipe étudiante de production de contenus (TikTok, Instagram, LinkedIn, Facebook, WhatsApp), analyse des performances et ajustement de la stratégie.</dd>
-            </dl></details>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="partenaires">
-      <div class="wrap">
-        <p class="section-kicker">Écosystème</p>
-        <h2 class="section-title">Relations entreprises &amp; partenariats</h2>
-        <ul class="partners reveal">
-          <li><strong><a href="https://www.nepad.org/" rel="noopener noreferrer" target="_blank">AUDA-NEPAD</a> / <a href="https://www.entwicklungsbank.kfw.de/Internationale-Finanzierung/KfW-Entwicklungsbank/" rel="noopener noreferrer" target="_blank">KfW</a></strong><span>Bailleurs du programme SIFA – Togo Digital Hub, depuis août 2024.</span></li>
-          <li><strong><a href="https://skillsafrica.org/" rel="noopener noreferrer" target="_blank">SIFA</a> – Togo Digital Hub</strong><span>Coordination d’appui d’un programme de formation au digital d’environ 1,6&nbsp;M€, dans six villes du Togo.</span></li>
-          <li><strong><a href="https://www.dagl.tg/communes/5-commune-du-golfe-2" rel="noopener noreferrer" target="_blank">Mairie du Golfe 2</a></strong><span>Programmes conjoints : 100 Mamans Digitalisées, Formation IA, classe IA d’Impact Digital.</span></li>
-          <li><strong><a href="https://www.eklore-ed.com/" rel="noopener noreferrer" target="_blank">Eklore Ed</a> (France)</strong><span>Partenaire académique de l’Executive MBA, avec des professeurs internationaux et locaux.</span></li>
-          <li><strong><a href="https://lome-bs.com/kreacity/" rel="noopener noreferrer" target="_blank">KREACITY</a></strong><span>Incubateur-accélérateur de LBS : coaching de porteurs de projets et programme Femmpact II.</span></li>
-          <li><strong><a href="https://www.todaers.org/" rel="noopener noreferrer" target="_blank">Tod’Aers Global Network</a></strong><span>Co-pilotage de six articles de recherche étudiants, en cours de publication.</span></li>
-          <li><strong><a href="https://digital.gouv.tg/?lang=fr" rel="noopener noreferrer" target="_blank">Agence Togo Digital</a></strong><span>Partenaire des ateliers d’Impact Digital – Les Semaines du Bachelier, édition 2024.</span></li>
-          <li><strong><a href="https://canalplustelecom.africa/" rel="noopener noreferrer" target="_blank">Group Vivendi Africa</a></strong><span>Partenaire des ateliers d’Impact Digital, édition 2024.</span></li>
-          <li><strong><a href="https://netisgroup.net/" rel="noopener noreferrer" target="_blank">NETIS Group</a></strong><span>Partenaire des ateliers d’Impact Digital, édition 2024.</span></li>
-          <li><strong><a href="https://moov-africa.tg/" rel="noopener noreferrer" target="_blank">Moov Africa Togo</a></strong><span>Stages en support technique et administration système (2018 et 2019).</span></li>
-          <li><strong><a href="https://usenghor-francophonie.org/" rel="noopener noreferrer" target="_blank">Université Senghor</a></strong><span>Partenaire académique du Master Management de projet et Transformation digitale.</span></li>
-          <li><strong>INTELO &amp; entreprises de Lomé</strong><span>Challenges professionnels devant plus de 50 entreprises, chaque année depuis 2021.</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section section-warm" id="international">
-      <div class="wrap">
-        <p class="section-kicker">Ouverture</p>
-        <h2 class="section-title">Expérience internationale</h2>
-        <div class="intl reveal">
-          <figure class="intl-lead">
-            <img src="maroc-1.webp" width="900" height="1200" alt="Boris AMEGANVI à l’école 1337 Coding School, devant une fresque 3D et le mur des langages de programmation (Python, Go, JS, C++)" loading="lazy">
-            <figcaption>À l’école 1337 Coding School, devant une fresque 3D et le mur des langages. Femmpact II, Maroc, septembre 2025.</figcaption>
-          </figure>
-          <div class="intl-copy">
-            <p>Dans le cadre du programme <a href="https://lome-bs.com/femmpact-ii-%F0%9F%87%B2%F0%9F%87%A6-arrive-au-togo-avec-lbs/" rel="noopener noreferrer" target="_blank">Femmpact II</a> (AMCI, GIZ et Social Innovation Lab de l’<a href="https://www.um6p.ma/" rel="noopener noreferrer" target="_blank">UM6P</a>), j’ai représenté <a href="https://lome-bs.com/" rel="noopener noreferrer" target="_blank">Lomé Business School</a> et son incubateur <a href="https://lome-bs.com/kreacity/" rel="noopener noreferrer" target="_blank">KREACITY</a> lors de deux sessions au Maroc. En septembre 2025, à Rabat, j’ai suivi la formation des responsables d’incubateurs («&nbsp;Apprentissage collaboratif et échange d’expertises&nbsp;»), avec des déplacements à Ben Guerir et Casablanca. En juin 2026, je suis revenu à Rabat avec des femmes entrepreneures sélectionnées, accompagnées pendant la «&nbsp;Résidence entrepreneuriale&nbsp;». KREACITY a été l’un des trois incubateurs togolais retenus pour ce programme de renforcement de capacités.</p>
-            <p>Au programme de la session de septembre 2025 : la découverte d’un écosystème entrepreneurial dense, et des échanges avec des structures d’accompagnement, de recherche et de formation.</p>
-            <ul class="intl-visits">
-              <li><a href="https://www.startgate.ma/" rel="noopener noreferrer" target="_blank">StartGate</a></li>
-              <li>Social Innovation Lab de l’<a href="https://www.um6p.ma/" rel="noopener noreferrer" target="_blank">UM6P</a>, à Ben Guerir</li>
-              <li><a href="https://www.greenenergypark.ma/" rel="noopener noreferrer" target="_blank">Green Energy Park</a></li>
-              <li><a href="https://1337.ma/" rel="noopener noreferrer" target="_blank">1337 Coding School</a></li>
-              <li><a href="https://www.technopark.ma/" rel="noopener noreferrer" target="_blank">TECHNOPARK Maroc</a> (MITC)</li>
-              <li><a href="https://alx-ventures.com/" rel="noopener noreferrer" target="_blank">ALX Ventures</a></li>
-            </ul>
-            <p>Les photographies de Femmpact II (session de septembre 2025) sont tirées du <a href="https://www.linkedin.com/feed/update/urn:li:activity:7385664775743062017/" rel="noopener noreferrer" target="_blank">post LinkedIn d’octobre 2025</a>.</p>
-            <p class="craiova-cert"><a class="btn btn-ghost" href="certificat-femmpact-ii-sept-2025.pdf" target="_blank" rel="noopener">Certificat septembre 2025 (PDF)</a> <a class="btn btn-ghost" href="certificat-femmpact-ii-juin-2026.pdf" target="_blank" rel="noopener">Certificat juin 2026 (PDF)</a></p>
-            <div class="intl-thumbs">
-              <figure>
+            <h3 style="margin-top:1.2rem;">FEMMPACT II · Maroc</h3>
+            <p>Deux sessions à Rabat avec KREACITY : formation des responsables d’incubateurs en septembre 2025, puis Résidence entrepreneuriale en juin 2026.</p>
+            <div class="photo-strip">
+              <button type="button" data-full="maroc-1.webp" data-caption="À l’école 1337 Coding School. Femmpact II, Maroc, septembre 2025.">
+                <img src="maroc-1.webp" width="900" height="1200" alt="Boris AMEGANVI à l’école 1337 Coding School" loading="lazy">
+              </button>
+              <button type="button" data-full="maroc-2.webp" data-caption="Dans un bâtiment contemporain, sous une arche en pixels.">
                 <img src="maroc-2.webp" width="480" height="640" alt="Boris AMEGANVI dans un bâtiment contemporain, sous une arche en pixels" loading="lazy">
-                <figcaption>Dans un bâtiment contemporain, sous une arche en pixels.</figcaption>
-              </figure>
-              <figure>
-                <img src="maroc-3.webp" width="480" height="319" alt="Table ronde de la délégation Femmpact II, avec un panel d’intervenantes" loading="lazy">
-                <figcaption>Table ronde de la délégation, avec un panel d’intervenantes.</figcaption>
-              </figure>
-              <figure>
+              </button>
+              <button type="button" data-full="maroc-3.webp" data-caption="Table ronde de la délégation Femmpact II.">
+                <img src="maroc-3.webp" width="480" height="319" alt="Table ronde de la délégation Femmpact II" loading="lazy">
+              </button>
+              <button type="button" data-full="maroc-4.webp" data-caption="Visite d’ALX Ventures.">
                 <img src="maroc-4.webp" width="480" height="640" alt="Boris AMEGANVI lors de la visite d’ALX Ventures" loading="lazy">
-                <figcaption>Visite d’ALX Ventures.</figcaption>
-              </figure>
+              </button>
             </div>
+            <details class="fold">
+              <summary>Autres expériences internationales</summary>
+              <ul>
+                <li>Finale internationale du GMC à Lagos, 11 – 13 novembre 2026.</li>
+                <li>Conférence à De Vinci Higher Education, Paris, février 2024 : «&nbsp;AI – at the Service of Languages?&nbsp;».</li>
+                <li>Partenariat académique avec Eklore Ed (France) pour l’Executive MBA, depuis 2024.</li>
+              </ul>
+            </details>
           </div>
         </div>
-            <div class="intl-craiova">
-              <h3>Erasmus+ · International Partnership Days, University of Craiova, décembre 2026</h3>
-              <p>Mobilité Erasmus+ du personnel pour formation (KA171, projet n°&nbsp;2024-1-RO01-KA171-HED-000239656) à l’<a href="https://www.ucv.ro/" rel="noopener noreferrer" target="_blank">University of Craiova</a> (Roumanie), dans le cadre des <em>International Partnership Days – Winter Edition</em> (2–6 décembre 2026 ; certificat du 2 au 4 décembre). Le programme a porté sur l’intelligence artificielle dans l’enseignement supérieur (atelier «&nbsp;AI for Teaching, Assessment &amp; Personalized Learning&nbsp;»), les microcredentials (atelier «&nbsp;Designing a Joint Microcredential&nbsp;»), un Partnership Lab, la mobilité Erasmus+, la visite du campus et de la Faculté d’Agronomie, et l’activité interculturelle «&nbsp;Winter Around the World&nbsp;». Le certificat a été remis à la séance de clôture, le 4 décembre.</p>
-              <p class="craiova-cert"><a class="btn btn-ghost" href="Certificat_Erasmus_Craiova_AMEGANVI.pdf">Télécharger le certificat de mobilité (PDF)</a></p>
-              <div class="craiova-gallery" id="craiova-galerie">
-                <button type="button" class="wide" data-full="craiova-01b.webp" data-caption="Remise du certificat, séance de clôture des International Partnership Days, le 4 décembre 2026.">
-                  <img src="craiova-01b.webp" width="1030" height="1200" alt="Boris AMEGANVI recevant le certificat de participation aux International Partnership Days, University of Craiova" loading="lazy">
-                  <span class="cap">Remise du certificat, séance de clôture des International Partnership Days, le 4 décembre 2026.</span>
-                </button>
-                <button type="button" data-full="craiova-15.webp" data-caption="Prise de parole en session.">
-                  <img src="craiova-15.webp" width="1200" height="800" alt="Boris AMEGANVI debout, en train de parler pendant une session, University of Craiova" loading="lazy">
-                  <span class="cap">Prise de parole en session.</span>
-                </button>
-                <button type="button" data-full="craiova-16.webp" data-caption="Séance de travail avec une collègue.">
-                  <img src="craiova-16.webp" width="1200" height="800" alt="Boris AMEGANVI en séance de travail avec une collègue, University of Craiova" loading="lazy">
-                  <span class="cap">Séance de travail avec une collègue.</span>
-                </button>
-                <button type="button" data-full="craiova-03.webp" data-caption="Photo de groupe devant le kakémono « University of Craiova – International Academic Mobility ».">
-                  <img src="craiova-03.webp" width="1200" height="800" alt="Photo de groupe des partenaires Erasmus+ devant le kakémono University of Craiova – International Academic Mobility" loading="lazy">
-                  <span class="cap">Photo de groupe devant le kakémono « University of Craiova – International Academic Mobility ».</span>
-                </button>
-                <button type="button" data-full="craiova-13.webp" data-caption="Découverte de Craiova : sur un pont suspendu.">
-                  <img src="craiova-13.webp" width="900" height="1200" alt="Boris AMEGANVI sur un pont suspendu, à Craiova" loading="lazy">
-                  <span class="cap">Découverte de Craiova : sur un pont suspendu.</span>
-                </button>
-              </div>
-            </div>
-            <div class="intl-more">
-              <h3>Autres expériences à l’international</h3>
-              <ul>
-                <li>Finale internationale du <a href="https://globalmanagementchallenge.pt/" rel="noopener noreferrer" target="_blank">Global Management Challenge</a> à Lagos, du 11 au 13 novembre 2026, après le mentorat de l’équipe LBS vainqueur de la phase togolaise.</li>
-                <li>Conférence à <a href="https://www.devinci.fr/" rel="noopener noreferrer" target="_blank">De Vinci Higher Education</a>, Paris, en février 2024 : International Forum on Cross-Disciplinary Learning Environment, «&nbsp;AI – at the Service of Languages?&nbsp;».</li>
-                <li>Partenariat académique avec <a href="https://www.eklore-ed.com/" rel="noopener noreferrer" target="_blank">Eklore Ed</a> (France) pour l’Executive MBA de LBS, depuis 2024.</li>
-              </ul>
-            </div>
+        <div class="edu-card" style="margin-top:1.4rem;">
+          <p class="section-kicker">Formation</p>
+          <ul class="edu-list">
+            <li><strong>Master 2 Management de projet et Transformation digitale</strong><span>Lomé Business School × Université Senghor — en cours, fin prévue mi-2027</span></li>
+            <li><strong>Licence professionnelle en administration des systèmes et réseaux</strong><span>Université de Lomé — 2020</span></li>
+            <li><strong>PMI Project Management Ready®</strong><span>Project Management Institute — mai 2026</span></li>
+            <li><strong>Linux Essentials</strong><span>Linux Professional Institute — juillet 2026</span></li>
+          </ul>
+          <details class="fold">
+            <summary>Voir les autres diplômes et certifications</summary>
+            <ul class="edu-list">
+              <li><strong>Baccalauréat série C</strong><span>Collège Père Augustin Planque, Lomé — 2015</span></li>
+              <li><strong>Suivi et évaluation d’un projet de développement</strong><span>Campus AFD — décembre 2023</span></li>
+              <li><strong>Certificat de participation – Confluences Togo</strong><span>Ambassade de France au Togo — oct.–déc. 2026 · <a href="certificat-confluences-togo.webp" target="_blank" rel="noopener">Voir le certificat</a></span></li>
+              <li><strong>Erasmus+ International Mobility Programme – Certificate</strong><span>University of Craiova — décembre 2026</span></li>
+              <li><strong>FEMMPACT II – « Résidence entrepreneuriale »</strong><span>AMCI, GIZ, UM6P — juin 2026 · <a href="certificat-femmpact-ii-juin-2026.pdf" target="_blank" rel="noopener">PDF</a></span></li>
+              <li><strong>FEMMPACT II – « Apprentissage collaboratif et échange d’expertises »</strong><span>AMCI, GIZ, UM6P — septembre 2025 · <a href="certificat-femmpact-ii-sept-2025.pdf" target="_blank" rel="noopener">PDF</a></span></li>
+              <li><strong>PMI GenAI for Project Managers</strong><span>Project Management Institute — novembre 2025</span></li>
+              <li><strong>Microsoft 365</strong><span>Microsoft Learn — 2022</span></li>
+              <li><strong>Gestion de projet agile</strong><span>OpenClassrooms</span></li>
+              <li><strong>Cybersécurité</strong><span>ANSSI (France) — octobre 2018</span></li>
+            </ul>
+          </details>
+        </div>
       </div>
     </section>
 
-    <section class="section section-tint" id="presse">
+    <section class="section" id="presse">
+      <span class="anchor-alias" id="partenaires"></span>
+      <span class="anchor-alias" id="references"></span>
       <div class="wrap">
-        <p class="section-kicker">Médias</p>
-        <h2 class="section-title">Dans la presse</h2>
-        <p class="press-intro">Articles de presse, pages officielles et pages d’événements qui me citent nommément.</p>
-
-        <div class="press-group">
-          <h3 class="press-group-title">Partenariat LBS–ESIEA</h3>
-          <ul class="press-list">
-            <li class="press-item">
-              <p class="press-meta"><span class="press-outlet">Lomé Business School</span><time datetime="2026-04-21">21 avril 2026</time></p>
-              <h4><a href="https://lome-bs.com/lbs-et-lesiea-renforcent-leur-partenariat-strategique-en-cybersecurite-et-intelligence-artificielle-a-lome/" rel="noopener noreferrer" target="_blank">LBS et l’ESIEA renforcent leur partenariat stratégique en Cybersécurité et Intelligence Artificielle à Lomé</a></h4>
-              <blockquote>
-                <p>«&nbsp;Comme le souligne Boris Ameganvi, Responsable Projet à LBS, ce partenariat permet une immersion directe dans les technologies innovantes et dans les exigences du marché international de l’emploi.&nbsp;»</p>
-              </blockquote>
-            </li>
-          </ul>
+        <p class="section-kicker">Crédibilité</p>
+        <h2 class="section-title">Presse, témoignages &amp; références</h2>
+        <p class="section-lead">Articles, pages officielles et pages d’événements qui me citent nommément.</p>
+        <div class="press-grid">
+          <article class="press-card">
+            <p class="press-meta">Lomé Business School · 21 avril 2026</p>
+            <h3><a href="https://lome-bs.com/lbs-et-lesiea-renforcent-leur-partenariat-strategique-en-cybersecurite-et-intelligence-artificielle-a-lome/" rel="noopener noreferrer" target="_blank">LBS et l’ESIEA renforcent leur partenariat stratégique</a></h3>
+            <p>«&nbsp;Comme le souligne Boris Ameganvi, Responsable Projet à LBS, ce partenariat permet une immersion directe dans les technologies innovantes…&nbsp;»</p>
+          </article>
+          <article class="press-card">
+            <p class="press-meta">Togo Réveil · 13 août 2025</p>
+            <h3><a href="https://togoreveil.tg/singlepost-golfe-2-forme-sa-jeunesse-l-039-ia-pour-31-6935" rel="noopener noreferrer" target="_blank">Golfe 2 forme sa jeunesse à l’IA</a></h3>
+            <p>«&nbsp;Boris Ameganvi, responsable projet IT à la LBS, a quant à lui précisé que les jeunes réaliseront des mini-projets concrets…&nbsp;»</p>
+          </article>
+          <article class="press-card">
+            <p class="press-meta">Pôle Léonard de Vinci · 20 février 2024</p>
+            <h3><a href="https://www.devinci.fr/evenements/conference-ai-at-the-service-of-languages/" rel="noopener noreferrer" target="_blank">Conférence « AI – at the service of languages ? »</a></h3>
+            <p>«&nbsp;Les intervenants&nbsp;: […] Boris Ameganvi, responsable de projet, administrateur Réseau-Système et CM à Lomé Business School […]&nbsp;»</p>
+          </article>
         </div>
-
-        <details class="fold fold-press"><summary>Voir les autres articles de presse</summary>
-        <div class="press-group">
-          <h3 class="press-group-title">Hackathons &amp; innovation (LBS)</h3>
-          <ul class="press-list">
-            <li class="press-item">
-              <p class="press-meta"><span class="press-outlet">Devpost</span><time datetime="2025-11-15">15–19 novembre 2025</time></p>
-              <h4><a lang="en" href="https://hack-days-in-lome.devpost.com/" rel="noopener noreferrer" target="_blank">Hack Days In Lome</a></h4>
-              <blockquote lang="en">
-                <p>“Judges&nbsp;: Boris AMEGANVI, Véronique TRONKA, Edéba Laure WOLOU DJELE, Jonathan AZIAGBEGNON, MAGNOUWAÏ Véronique”</p>
-              </blockquote>
-              <p class="press-tr">Jury&nbsp;: Boris AMEGANVI, Véronique TRONKA, Edéba Laure WOLOU DJELE, Jonathan AZIAGBEGNON, MAGNOUWAÏ Véronique.</p>
-            </li>
-            <li class="press-item">
-              <p class="press-meta"><span class="press-outlet">Zindi</span><time datetime="2023">2023</time></p>
-              <h4><a lang="en" href="https://zindi.world/competitions/intelo-2023-hackaton-it" rel="noopener noreferrer" target="_blank">INTELO 2023 - HACKATON IT</a></h4>
-              <blockquote lang="en">
-                <p>“If you are from Togo reach out to AMEGANVI Boris […] to join.”</p>
-              </blockquote>
-              <p class="press-tr">Si vous êtes au Togo, contactez AMEGANVI Boris pour participer.</p>
-            </li>
-          </ul>
-        </div>
-
-        <div class="press-group">
-          <h3 class="press-group-title">Formation IA – Commune de Golfe 2 (août 2025)</h3>
-          <ul class="press-list">
-            <li class="press-item">
-              <p class="press-meta"><span class="press-outlet">Togo Réveil</span><time datetime="2025-08-13">13 août 2025</time></p>
-              <h4><a href="https://togoreveil.tg/singlepost-golfe-2-forme-sa-jeunesse-l-039-ia-pour-31-6935" rel="noopener noreferrer" target="_blank">Golfe 2 forme sa jeunesse à l’IA pour bâtir un avenir durable</a></h4>
-              <blockquote>
-                <p>«&nbsp;Boris Ameganvi, responsable projet IT à la LBS, a quant à lui précisé que les jeunes réaliseront des mini-projets concrets, comme l’automatisation du suivi de la collecte des déchets, afin de proposer des solutions utiles à leur communauté.&nbsp;»</p>
-              </blockquote>
-            </li>
-            <li class="press-item">
-              <p class="press-meta"><span class="press-outlet">Univers.tg</span><time datetime="2025-08-13">13 août 2025</time></p>
-              <h4><a href="https://univers.tg/index.php/2025/08/13/golfe-2-lance-une-formation-gratuite-en-ia-pour-stimuler-lemployabilite-des-jeunes/" rel="noopener noreferrer" target="_blank">Golfe 2 lance une formation gratuite en IA pour stimuler l’employabilité des jeunes</a></h4>
-              <blockquote>
-                <p>«&nbsp;Le formateur Boris Ameganvi a précisé que des mini-projets concrets, comme l’automatisation du suivi de collecte des déchets, seront réalisés afin de développer des solutions utiles à la communauté.&nbsp;»</p>
-              </blockquote>
-            </li>
-            <li class="press-item">
-              <p class="press-meta"><span class="press-outlet">Afreepress</span><time datetime="2025-08-12">12 août 2025</time></p>
-              <h4><a href="https://afreepress.tg/journee-internationale-de-la-jeunesse-golfe-2-mise-sur-lintelligence-artificielle-pour-propulser-sa-jeunesse-vers-lavant/" rel="noopener noreferrer" target="_blank">Journée internationale de la jeunesse&nbsp;: Golfe 2 mise sur l’Intelligence Artificielle pour propulser sa jeunesse vers l’avant</a></h4>
-              <blockquote>
-                <p>«&nbsp;Pour sa part, le formateur Boris Ameganvi, responsable projet IT à LBS, a indiqué que les participants réaliseront des mini-projets concrets. “L’objectif est de développer des solutions directement utiles à la communauté, comme l’automatisation du suivi de collecte des déchets”, a-t-il expliqué.&nbsp;»</p>
-              </blockquote>
-            </li>
-            <li class="press-item">
-              <p class="press-meta"><span class="press-outlet">Levisionnaire</span><time datetime="2025-08-12">12 août 2025</time></p>
-              <h4><a href="https://levisionnaire.tg/golfe-2-et-lbs-lancent-une-formation-gratuite-en-intelligence-artificielle-pour-la-jeunesse-locale/" rel="noopener noreferrer" target="_blank">Golfe 2 et LBS lancent une formation gratuite en intelligence artificielle pour la jeunesse locale</a></h4>
-              <blockquote>
-                <p>«&nbsp;Le formateur Boris Ameganvi, responsable projet IT à LBS, précise que les jeunes réaliseront des mini-projets concrets, comme l’automatisation du suivi de collecte des déchets.&nbsp;»</p>
-              </blockquote>
-            </li>
-            <li class="press-item">
-              <p class="press-meta"><span class="press-outlet">Togo News Info</span><time datetime="2025-08-12">12 août 2025</time></p>
-              <h4><a href="https://togonewsinfo.tg/wp/2025/08/12/developpement-local-golfe-2-le-maire-konou-noukafou-mise-sur-lintelligence-artificielle-pour-propulser-la-jeunesse-et-booster-le-developpement-local/" rel="noopener noreferrer" target="_blank">Développement local / Golfe 2&nbsp;: le maire Konou Noukafou mise sur l’Intelligence Artificielle pour propulser la jeunesse et booster le développement local</a></h4>
-              <blockquote>
-                <p>«&nbsp;Boris Ameganvi, responsable projet IT à LBS, ajoute&nbsp;: “Les participants développeront des mini-projets concrets, comme l’automatisation du suivi de collecte des déchets, directement utiles à la communauté.”&nbsp;»</p>
-              </blockquote>
-            </li>
-          </ul>
-        </div>
-
-        <div class="press-group">
-          <h3 class="press-group-title">Conférence «&nbsp;AI – at the service of languages&nbsp;?&nbsp;» (février 2024)</h3>
-          <ul class="press-list">
-            <li class="press-item">
-              <p class="press-meta"><span class="press-outlet">Pôle Léonard de Vinci</span><time datetime="2024-02-20">20 février 2024</time></p>
-              <h4><a href="https://www.devinci.fr/evenements/conference-ai-at-the-service-of-languages/" rel="noopener noreferrer" target="_blank">Conférence «&nbsp;AI – at the service of languages&nbsp;?&nbsp;»</a></h4>
-              <blockquote>
-                <p>«&nbsp;Les intervenants&nbsp;: […] Boris Ameganvi, responsable de projet, administrateur Réseau-Système et CM à Lomé Business School […]&nbsp;»</p>
-              </blockquote>
-            </li>
-            <li class="press-item">
-              <p class="press-meta"><span class="press-outlet">Success Project</span><time datetime="2024-02">février 2024 (événement)</time></p>
-              <h4><a lang="en" href="https://project-success.org/news/8" rel="noopener noreferrer" target="_blank">Communication Deployment Hackathon and The International Forum on Implementing Cross-Disciplinary Learning Environment</a></h4>
-              <blockquote lang="en">
-                <p>“Lome Business School (Togo): Boris Ameganvi, Project Manager, Network-System Administrator.”</p>
-              </blockquote>
-              <p class="press-tr">Lomé Business School (Togo)&nbsp;: Boris Ameganvi, responsable de projet, administrateur réseau-système.</p>
-            </li>
-          </ul>
-        </div>
-
+        <details class="fold fold-press">
+          <summary>Voir les autres articles de presse</summary>
+          <div class="press-grid" style="margin-top:1rem;">
+            <article class="press-card">
+              <p class="press-meta">Univers.tg · 13 août 2025</p>
+              <h3><a href="https://univers.tg/index.php/2025/08/13/golfe-2-lance-une-formation-gratuite-en-ia-pour-stimuler-lemployabilite-des-jeunes/" rel="noopener noreferrer" target="_blank">Golfe 2 lance une formation gratuite en IA</a></h3>
+              <p>«&nbsp;Le formateur Boris Ameganvi a précisé que des mini-projets concrets… seront réalisés…&nbsp;»</p>
+            </article>
+            <article class="press-card">
+              <p class="press-meta">Afreepress · 12 août 2025</p>
+              <h3><a href="https://afreepress.tg/journee-internationale-de-la-jeunesse-golfe-2-mise-sur-lintelligence-artificielle-pour-propulser-sa-jeunesse-vers-lavant/" rel="noopener noreferrer" target="_blank">Golfe 2 mise sur l’Intelligence Artificielle</a></h3>
+              <p>«&nbsp;le formateur Boris Ameganvi, responsable projet IT à LBS, a indiqué que les participants réaliseront des mini-projets concrets.&nbsp;»</p>
+            </article>
+            <article class="press-card">
+              <p class="press-meta">Levisionnaire · 12 août 2025</p>
+              <h3><a href="https://levisionnaire.tg/golfe-2-et-lbs-lancent-une-formation-gratuite-en-intelligence-artificielle-pour-la-jeunesse-locale/" rel="noopener noreferrer" target="_blank">Golfe 2 et LBS lancent une formation gratuite en IA</a></h3>
+              <p>«&nbsp;Le formateur Boris Ameganvi, responsable projet IT à LBS, précise que les jeunes réaliseront des mini-projets concrets…&nbsp;»</p>
+            </article>
+            <article class="press-card">
+              <p class="press-meta">Togo News Info · 12 août 2025</p>
+              <h3><a href="https://togonewsinfo.tg/wp/2025/08/12/developpement-local-golfe-2-le-maire-konou-noukafou-mise-sur-lintelligence-artificielle-pour-propulser-la-jeunesse-et-booster-le-developpement-local/" rel="noopener noreferrer" target="_blank">Golfe 2 et l’intelligence artificielle</a></h3>
+              <p>«&nbsp;Boris Ameganvi, responsable projet IT à LBS, ajoute&nbsp;: “Les participants développeront des mini-projets concrets…”&nbsp;»</p>
+            </article>
+            <article class="press-card">
+              <p class="press-meta">Devpost · novembre 2025</p>
+              <h3><a lang="en" href="https://hack-days-in-lome.devpost.com/" rel="noopener noreferrer" target="_blank">Hack Days In Lome</a></h3>
+              <p>Jury&nbsp;: Boris AMEGANVI, Véronique TRONKA, Edéba Laure WOLOU DJELE, Jonathan AZIAGBEGNON, MAGNOUWAÏ Véronique.</p>
+            </article>
+            <article class="press-card">
+              <p class="press-meta">Zindi · 2023</p>
+              <h3><a lang="en" href="https://zindi.world/competitions/intelo-2023-hackaton-it" rel="noopener noreferrer" target="_blank">INTELO 2023 - HACKATON IT</a></h3>
+              <p>Si vous êtes au Togo, contactez AMEGANVI Boris pour participer.</p>
+            </article>
+            <article class="press-card">
+              <p class="press-meta">Success Project · février 2024</p>
+              <h3><a lang="en" href="https://project-success.org/news/8" rel="noopener noreferrer" target="_blank">International Forum on Implementing Cross-Disciplinary Learning Environment</a></h3>
+              <p>Lomé Business School (Togo)&nbsp;: Boris Ameganvi, responsable de projet, administrateur réseau-système.</p>
+            </article>
+          </div>
         </details>
 
-        <div class="press-group mentions-group">
-          <h3 class="press-group-title">Ils parlent de moi</h3>
-          <p class="mentions-intro">Quelques publications LinkedIn de tiers qui font mon éloge.</p>
-          <ul class="press-list">
-            <li class="press-item mention-item">
-              <p class="press-meta"><span class="press-outlet">Mélissa Akemakou</span><time datetime="2025-11-03">3 novembre 2025</time></p>
-              <blockquote>
-                <p>«&nbsp;Ma gratitude va également à Boris AMEGANVI, le responsable des programmes. Son travail est exemplaire&nbsp;: un dévouement sans faille pour la réussite du programme et une prestation de très haute qualité, ceci même lorsqu’il a été souffrant. Un professionnalisme qui force l’admiration.&nbsp;»</p>
-              </blockquote>
-              <p class="mention-link"><a aria-label="Voir le post LinkedIn de Mélissa Akemakou" href="https://fr.linkedin.com/posts/melissa-akemakou_mymondaymotivation-rse-%C3%A9thique-activity-7391069085717131265-vfhY" rel="noopener noreferrer" target="_blank">Voir le post</a></p>
-            </li>
-            <li class="press-item mention-item">
-              <p class="press-meta"><span class="press-outlet">Cédric Jean-Marc AMOUZOU-ABLO</span><time datetime="2024-12-14">14 décembre 2024</time></p>
-              <blockquote>
-                <p>«&nbsp;Boris AMEGANVI, qui nous a captivés avec une présentation sur la gestion de projet agile avec Scrum. […] Mais grâce à ses explications claires et à son expertise, je suis rentré chez moi un peu moins bête 🤣. Merci, Monsieur Boris&nbsp;!&nbsp;»</p>
-              </blockquote>
-              <p class="mention-link"><a aria-label="Voir le post LinkedIn de Cédric Jean-Marc AMOUZOU-ABLO" href="https://fr.linkedin.com/posts/cedric-amouzou-ablo-_meetuptech-agile-scrum-activity-7273774233682423809-3LJy" rel="noopener noreferrer" target="_blank">Voir le post</a></p>
-            </li>
-            <li class="press-item mention-item">
-              <p class="press-meta"><span class="press-outlet">Laté Mawutowou LAWSON</span><time datetime="2024-08-27">27 août 2024</time></p>
-              <blockquote>
-                <p>«&nbsp;Je n’ai pas de mots pour te remercier, Boris AMEGANVI, pour ta patience. Merci pour ton haut niveau de communication, ta ponctualité et ton sens du professionnalisme. Sans ta coordination, je ne sais pas si tout ça aurait été possible.&nbsp;»</p>
-              </blockquote>
-              <p class="mention-link"><a aria-label="Voir le post LinkedIn de Laté Mawutowou LAWSON" href="https://fr.linkedin.com/posts/mawutowoulawson_le-digital-marketing-bootcamp-l%C3%A9dition-activity-7234145123519922176-4jYM" rel="noopener noreferrer" target="_blank">Voir le post</a></p>
-            </li>
-          </ul>
+        <h3 class="subhead-inline">Ils parlent de moi</h3>
+        <div class="quote-grid">
+          <article class="quote-card">
+            <p class="quote-meta">Mélissa Akemakou · 3 novembre 2025</p>
+            <p>«&nbsp;Son travail est exemplaire&nbsp;: un dévouement sans faille pour la réussite du programme et une prestation de très haute qualité… Un professionnalisme qui force l’admiration.&nbsp;»</p>
+            <p><a href="https://fr.linkedin.com/posts/melissa-akemakou_mymondaymotivation-rse-%C3%A9thique-activity-7391069085717131265-vfhY" rel="noopener noreferrer" target="_blank">Voir le post</a></p>
+          </article>
+          <article class="quote-card">
+            <p class="quote-meta">Cédric Jean-Marc AMOUZOU-ABLO · 14 décembre 2024</p>
+            <p>«&nbsp;Boris AMEGANVI, qui nous a captivés avec une présentation sur la gestion de projet agile avec Scrum… Merci, Monsieur Boris&nbsp;!&nbsp;»</p>
+            <p><a href="https://fr.linkedin.com/posts/cedric-amouzou-ablo-_meetuptech-agile-scrum-activity-7273774233682423809-3LJy" rel="noopener noreferrer" target="_blank">Voir le post</a></p>
+          </article>
+          <article class="quote-card">
+            <p class="quote-meta">Laté Mawutowou LAWSON · 27 août 2024</p>
+            <p>«&nbsp;Merci pour ton haut niveau de communication, ta ponctualité et ton sens du professionnalisme. Sans ta coordination, je ne sais pas si tout ça aurait été possible.&nbsp;»</p>
+            <p><a href="https://fr.linkedin.com/posts/mawutowoulawson_le-digital-marketing-bootcamp-l%C3%A9dition-activity-7234145123519922176-4jYM" rel="noopener noreferrer" target="_blank">Voir le post</a></p>
+          </article>
         </div>
-      </div>
-    </section>
 
-    <section class="section" id="methode">
-      <div class="wrap">
-        <p class="section-kicker">Méthode</p>
-        <h2 class="section-title">Ma façon de travailler</h2>
-        <div class="work-grid reveal">
-          <article class="work-card">
-            <h3>Une petite équipe, beaucoup d’activités</h3>
-            <p>Je travaille dans un service de trois personnes à Lomé Business School, qui organise de nombreuses activités étudiantes et associatives. L’enjeu est de rester coordonné, de répartir clairement les rôles et de tenir le rythme tout au long de l’année.</p>
-          </article>
-          <article class="work-card">
-            <h3>Mentorat et représentation</h3>
-            <p>J’ai formé et mentoré l’équipe LBS vainqueur du GMC Togo, qualifiée pour la finale à Lagos. Je suis aussi le représentant de l’école pour ses quatre équipes étudiantes sur cette compétition.</p>
-          </article>
-          <article class="work-card">
-            <h3>Encadrement de la recherche étudiante</h3>
-            <p>Avec Tod’Aers Global Network, j’ai co-piloté une équipe d’étudiants de LBS qui a rédigé six articles de recherche, aujourd’hui en cours de publication. Le travail se fait en suivi régulier, sujet par sujet, jusqu’au livrable.</p>
-          </article>
-          <article class="work-card">
-            <h3>Enseignement et transmission</h3>
-            <p>J’enseigne «&nbsp;Outils numériques &amp; efficacité professionnelle&nbsp;» aux quatre groupes de Bachelor 1 Management, et j’y fais notamment travailler ChatGPT, Microsoft Copilot, Gemini et Claude. Je coache aussi les porteurs de projets de KREACITY.</p>
-          </article>
-          <article class="work-card">
-            <h3>Travail avec les partenaires</h3>
-            <p>Que ce soit avec la mairie du Golfe&nbsp;2, les bailleurs de SIFA, Eklore Ed ou les entreprises présentes à INTELO et Impact Digital, je relie les besoins de terrain, le calendrier de l’école et les attendus des partenaires.</p>
-          </article>
-          <article class="work-card">
-            <h3>Une équipe étudiante de contenus</h3>
-            <p>Sur les réseaux sociaux, je ne fais pas tout seul : je constitue et j’anime une équipe étudiante de production, je conçois les visuels, puis j’analyse les résultats pour ajuster la ligne. C’est un travail d’équipe, avec un cap commun.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+        <h3 class="subhead-inline">Partenaires</h3>
+        <ul class="partner-bar">
+          <li><a href="https://www.nepad.org/" rel="noopener noreferrer" target="_blank">AUDA-NEPAD</a></li>
+          <li><a href="https://www.entwicklungsbank.kfw.de/Internationale-Finanzierung/KfW-Entwicklungsbank/" rel="noopener noreferrer" target="_blank">KfW</a></li>
+          <li><a href="https://skillsafrica.org/" rel="noopener noreferrer" target="_blank">SIFA</a></li>
+          <li><a href="https://www.dagl.tg/communes/5-commune-du-golfe-2" rel="noopener noreferrer" target="_blank">Mairie du Golfe 2</a></li>
+          <li><a href="https://www.eklore-ed.com/" rel="noopener noreferrer" target="_blank">Eklore Ed</a></li>
+          <li><a href="https://lome-bs.com/kreacity/" rel="noopener noreferrer" target="_blank">KREACITY</a></li>
+          <li><a href="https://www.todaers.org/" rel="noopener noreferrer" target="_blank">Tod’Aers Global Network</a></li>
+          <li><a href="https://usenghor-francophonie.org/" rel="noopener noreferrer" target="_blank">Université Senghor</a></li>
+        </ul>
 
-    <section class="section section-tint" id="competences">
-      <div class="wrap">
-        <p class="section-kicker">Savoir-faire</p>
-        <h2 class="section-title">Compétences</h2>
-        <div class="skill-groups reveal">
-          <article class="skill">
-            <h3>Gestion de projet</h3>
-            <p>Planification, coordination et suivi, suivi-évaluation, due diligence, relation avec les bailleurs et partenaires, ingénierie de formation, organisation d’événements.</p>
-          </article>
-          <article class="skill">
-            <h3>Management et conduite du changement</h3>
-            <p>Management d’équipes de jeunes, leadership, conduite du changement IT.</p>
-          </article>
-          <article class="skill">
-            <h3>Systèmes et réseaux</h3>
-            <p>Windows Server, AD DS, DNS, GPO ; virtualisation (Hyper-V, VMware Workstation/ESXi, VirtualBox) ; routeurs et commutateurs Cisco ; sauvegarde (BackupPC, System Center DPM) ; maintenance et support technique.</p>
-          </article>
-          <article class="skill">
-            <h3>Microsoft 365 et automatisation</h3>
-            <p>SharePoint, Teams, Centre d’administration ; automatisation avec Power Automate.</p>
-          </article>
-          <article class="skill">
-            <h3>Communication digitale et design</h3>
-            <p>Réseaux sociaux (TikTok, Instagram, LinkedIn, Facebook, WhatsApp), création de contenus, conception graphique (Photoshop, Illustrator, Canva), analyse de performance.</p>
-          </article>
-          <article class="skill">
-            <h3>Outils d’intelligence artificielle</h3>
-            <p>Utilisation et enseignement de ChatGPT, Microsoft Copilot, Gemini et Claude, notamment dans le cours «&nbsp;Outils numériques &amp; efficacité professionnelle&nbsp;».</p>
-          </article>
-        </div>
-        <p class="langs"><strong>Langues — </strong>Français : maîtrise parfaite · Anglais : niveau intermédiaire · Éwé : langue maternelle</p>
-      </div>
-    </section>
-
-    <section class="section" id="formation">
-      <div class="wrap">
-        <p class="section-kicker">Parcours académique</p>
-        <h2 class="section-title">Formation &amp; certifications</h2>
-        <div class="two-col reveal">
-          <div>
-            <p class="section-kicker subhead">Diplômes et formation continue</p>
-            <ul class="edu">
-              <li>
-                <h3>Master 2 Management de projet et Transformation digitale</h3>
-                <p class="meta">Lomé Business School × Université Senghor — en cours, fin prévue mi-2027</p>
-              </li>
-              <li>
-                <h3>Licence professionnelle en administration des systèmes et réseaux informatiques</h3>
-                <p class="meta">Centre Informatique et de Calcul (CIC), Université de Lomé — aujourd’hui École Polytechnique de Lomé (EPL) — 2020</p>
-              </li>
-              <li>
-                <h3>Baccalauréat série C</h3>
-                <p class="meta">Collège Père Augustin Planque, Lomé — 2015</p>
-              </li>
-              <li>
-                <h3>Suivi et évaluation d’un projet de développement</h3>
-                <p class="meta">Campus AFD — décembre 2023</p>
-              </li>
-            </ul>
-          </div>
-          <div>
-            <p class="section-kicker subhead">Certifications et distinctions</p>
-            <div class="cert-badges" role="group" aria-label="Organismes de certification">
-              <span class="cert-badge">Certificat de participation – Confluences Togo<em>Ambassade de France au Togo — oct.–déc. 2026 · Tuteur pédagogique (LBS)</em></span>
-              <span class="cert-badge">Erasmus+ International Mobility Programme – Certificate<em>University of Craiova — décembre 2026</em></span>
-              <span class="cert-badge">FEMMPACT II – «&nbsp;Résidence entrepreneuriale&nbsp;»<em>AMCI, GIZ, UM6P Social Innovation Lab — juin 2026</em></span>
-              <span class="cert-badge">FEMMPACT II – «&nbsp;Apprentissage collaboratif et échange d’expertises&nbsp;»<em>AMCI, GIZ, UM6P Social Innovation Lab — septembre 2025</em></span>
-              <a class="cert-badge" href="https://www.pmi.org/" rel="noopener noreferrer" target="_blank">PMI Project Management Ready<sup>®</sup><em>Project Management Institute — mai 2026</em></a>
-              <a class="cert-badge" href="https://www.pmi.org/" rel="noopener noreferrer" target="_blank">PMI GenAI for Project Managers<em>Project Management Institute — novembre 2025</em></a>
-              <a class="cert-badge" href="https://www.lpi.org/our-certifications/linux-essentials-overview/" rel="noopener noreferrer" target="_blank">Linux Essentials<em>Linux Professional Institute — juillet 2026</em></a>
-              <a class="cert-badge" href="https://learn.microsoft.com/" rel="noopener noreferrer" target="_blank">Microsoft 365<em>Microsoft Learn — 2022</em></a>
-              <a class="cert-badge" href="https://www.afd.fr/fr/ressources/le-campus-afd-et-ses-formations" rel="noopener noreferrer" target="_blank">Suivi-évaluation<em>Campus AFD — décembre 2023</em></a>
-              <a class="cert-badge" href="https://openclassrooms.com/" rel="noopener noreferrer" target="_blank">Gestion de projet agile<em>OpenClassrooms</em></a>
-              <a class="cert-badge" href="https://www.ssi.gouv.fr/" rel="noopener noreferrer" target="_blank">Cybersécurité<em>ANSSI (France) — octobre 2018</em></a>
-            </div>
-            <ul class="cert-list">
-              <li>
-                <strong>Certificat de participation – Confluences Togo</strong>
-                <span>Ambassade de France au Togo — oct.–déc. 2026. Tuteur pédagogique à Lomé Business School.</span>
-                <p class="craiova-cert" style="margin:0.6rem 0 0;"><a class="btn btn-ghost" href="certificat-confluences-togo.webp" target="_blank" rel="noopener">Voir le certificat</a></p>
-              </li>
-              <li>
-                <strong>Erasmus+ International Mobility Programme – Certificate</strong>
-                <span>University of Craiova — décembre 2026. Mobilité du 2 au 4 décembre 2026. Compétences développées : communication interculturelle, travail d’équipe, adaptabilité, créativité, aisance en environnement international.</span>
-              </li>
-              <li>
-                <strong>FEMMPACT II – Certificat de participation «&nbsp;Résidence entrepreneuriale&nbsp;»</strong>
-                <span>AMCI, GIZ et Social Innovation Lab de l’UM6P — du 16 au 25 juin 2026, Rabat (Maroc). Retour avec des femmes entrepreneures sélectionnées, accompagnées pendant la résidence.</span>
-                <p class="craiova-cert" style="margin:0.6rem 0 0;"><a class="btn btn-ghost" href="certificat-femmpact-ii-juin-2026.pdf" target="_blank" rel="noopener">Voir le certificat (PDF)</a></p>
-              </li>
-              <li>
-                <strong>FEMMPACT II – Certificat de participation «&nbsp;Apprentissage collaboratif et échange d’expertises&nbsp;»</strong>
-                <span>AMCI, GIZ et Social Innovation Lab de l’UM6P — du 9 au 18 septembre 2025, Rabat (Maroc). Formation des responsables d’incubateurs.</span>
-                <p class="craiova-cert" style="margin:0.6rem 0 0;"><a class="btn btn-ghost" href="certificat-femmpact-ii-sept-2025.pdf" target="_blank" rel="noopener">Voir le certificat (PDF)</a></p>
-              </li>
-              <li>
-                <strong>PMI Project Management Ready<sup>®</sup></strong>
-                <span>Project Management Institute — 8 mai 2026 (identifiant MmBM-s4kd ; valable jusqu’en mai 2031)</span>
-              </li>
-              <li>
-                <strong>Practical Application of Generative AI for Project Managers</strong>
-                <span>Project Management Institute — novembre 2025</span>
-              </li>
-              <li>
-                <strong>Linux Essentials</strong>
-                <span>Linux Professional Institute (LPI) — 7 juillet 2026</span>
-              </li>
-              <li>
-                <strong>Microsoft 365 Fundamentals</strong>
-                <span>Describe Microsoft 365 core services and concepts — Microsoft Learn, juin 2022</span>
-              </li>
-              <li>
-                <strong>Notions de base de Microsoft 365</strong>
-                <span>Sécurité et conformité Microsoft 365 — Microsoft Learn, juin 2022</span>
-              </li>
-              <li>
-                <strong>Déployer et gérer une infrastructure d’identité</strong>
-                <span>Microsoft Learn — avril 2022</span>
-              </li>
-              <li>
-                <strong>Initiez-vous à la gestion de projet agile</strong>
-                <span>OpenClassrooms</span>
-              </li>
-              <li>
-                <strong>Attestation de suivi de cours en cybersécurité</strong>
-                <span>ANSSI (France) — octobre 2018</span>
-              </li>
-              <li>
-                <strong>Attestation de paneliste</strong>
-                <span>SoWe / Yas Togo</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-        <div class="two-col reveal" style="margin-top:3.5rem;">
-          <div>
-            <p class="section-kicker subhead">Conférence et distinction</p>
-            <ul class="plus-list">
-              <li>International Forum on Cross-Disciplinary Learning Environment : «&nbsp;AI – at the Service of Languages?&nbsp;» — De Vinci Higher Education, Paris (France) — février 2024</li>
-              <li>Distinction de Lomé Business School pour l’engagement et les actions menées au sein de l’établissement — novembre 2023</li>
-            </ul>
-          </div>
-          <div>
-            <p class="section-kicker subhead">Engagement associatif</p>
-            <ul class="plus-list">
-              <li>Membre du think tank «&nbsp;Forum 2040&nbsp;», plateforme de réflexion sur l’avenir de l’éducation en Afrique — depuis novembre 2024</li>
-              <li>Membre de l’association «&nbsp;1 Milliard de sourires&nbsp;», œuvrant pour le bien-être des enfants — depuis juin 2024</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-tint" id="references">
-      <div class="wrap">
-        <p class="section-kicker">Recommandations</p>
-        <h2 class="section-title">Références</h2>
-        <div class="ref-grid reveal">
+        <h3 class="subhead-inline">Références</h3>
+        <div class="ref-grid">
           <article class="ref-card">
             <h3>Patience ADJIVON</h3>
             <p>Co-fondatrice et Responsable Marketing</p>
-            <p class="ref-org"><a href="https://lome-bs.com/" rel="noopener noreferrer" target="_blank">Lomé Business School</a></p>
+            <p><a href="https://lome-bs.com/" rel="noopener noreferrer" target="_blank">Lomé Business School</a></p>
           </article>
           <article class="ref-card">
             <h3>Fulgence AMANI</h3>
             <p>Directeur Général</p>
-            <p class="ref-org"><a href="https://lome-bs.com/" rel="noopener noreferrer" target="_blank">Lomé Business School</a></p>
+            <p><a href="https://lome-bs.com/" rel="noopener noreferrer" target="_blank">Lomé Business School</a></p>
           </article>
           <article class="ref-card">
             <h3>Philippe AWAGA</h3>
             <p>Directeur Général</p>
-            <p class="ref-org">Cabinet SYNERGIE</p>
+            <p>Cabinet SYNERGIE</p>
           </article>
           <article class="ref-card">
             <h3>Manuel NTUMBA</h3>
             <p>Head of Monitoring &amp; Evaluation</p>
-            <p class="ref-org">United Nations</p>
+            <p>United Nations</p>
           </article>
         </div>
         <p class="ref-note">Coordonnées disponibles sur demande.</p>
@@ -1197,6 +742,159 @@
     </div>
   </footer>
 
+  <dialog class="case-modal" id="case-sifa" aria-labelledby="case-sifa-title">
+    <div class="case-modal-inner">
+      <button type="button" class="case-close" aria-label="Fermer">×</button>
+      <h2 id="case-sifa-title">SIFA – Togo Digital Hub</h2>
+      <p class="case-meta">Depuis août 2024 · <a href="https://skillsafrica.org/" rel="noopener noreferrer" target="_blank">SIFA</a> · AUDA-NEPAD / KfW</p>
+      <p class="case-result"><strong>Résultat.</strong> 430 bénéficiaires accompagnés, pour 430 ordinateurs portables.</p>
+      <dl>
+        <dt>Contexte</dt>
+        <dd>Programme de formation au digital (Skills Initiative for Africa), d’environ 1,6&nbsp;M€, à Lomé, Kpalimé, Atakpamé, Sokodé, Kara et Dapaong.</dd>
+        <dt>Rôle</dt>
+        <dd>Coordination d’appui, dont une mission de due diligence.</dd>
+        <dt>Actions</dt>
+        <dd>Due diligence et appui au marché de 430 ordinateurs portables, avec évaluation des offres en comité de 4 membres.</dd>
+      </dl>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="case-gmc" aria-labelledby="case-gmc-title">
+    <div class="case-modal-inner">
+      <button type="button" class="case-close" aria-label="Fermer">×</button>
+      <h2 id="case-gmc-title">Global Management Challenge Togo</h2>
+      <p class="case-meta">2026 · <a href="https://globalmanagementchallenge.pt/" rel="noopener noreferrer" target="_blank">GMC</a> · Lomé Business School</p>
+      <p class="case-result"><strong>Résultat.</strong> L’équipe LBS a remporté la phase togolaise et s’est qualifiée pour la finale internationale à Lagos (11 – 13 novembre 2026).</p>
+      <dl>
+        <dt>Contexte</dt>
+        <dd>Compétition internationale de gestion. Phase nationale du 19 au 23 octobre 2026, finale internationale à Lagos du 11 au 13 novembre 2026.</dd>
+        <dt>Rôle</dt>
+        <dd>Représentant de Lomé Business School pour ses quatre équipes étudiantes.</dd>
+        <dt>Actions</dt>
+        <dd>Formation et mentorat de l’équipe LBS engagée sur la compétition.</dd>
+      </dl>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="case-femmpact" aria-labelledby="case-femmpact-title">
+    <div class="case-modal-inner">
+      <button type="button" class="case-close" aria-label="Fermer">×</button>
+      <h2 id="case-femmpact-title">FEMMPACT II, de la formation des incubateurs à la Résidence entrepreneuriale</h2>
+      <p class="case-meta">Septembre 2025 et juin 2026 · <a href="https://lome-bs.com/kreacity/" rel="noopener noreferrer" target="_blank">KREACITY</a> · AMCI, GIZ, Social Innovation Lab de l’UM6P · Rabat</p>
+      <p class="case-result"><strong>Résultat.</strong> Deux certificats de participation. Un post LinkedIn relatant la session de septembre 2025 a totalisé 17&nbsp;612 impressions.</p>
+      <dl>
+        <dt>Contexte</dt>
+        <dd>Programme FEMMPACT II, organisé par l’AMCI, la GIZ et le Social Innovation Lab de l’UM6P. Avec KREACITY, LBS a été l’un des trois incubateurs togolais retenus.</dd>
+        <dt>Rôle</dt>
+        <dd>Représentation de LBS et de KREACITY. Septembre 2025 (9 – 18) : formation des responsables d’incubateurs. Juin 2026 (16 – 25) : retour avec des femmes entrepreneures sélectionnées, accompagnées pendant la «&nbsp;Résidence entrepreneuriale&nbsp;».</dd>
+        <dt>Actions</dt>
+        <dd>Session de septembre 2025 : déplacements à Rabat, Ben Guerir et Casablanca, et visites de StartGate, du Social Innovation Lab de l’UM6P, du Green Energy Park, de 1337 Coding School, de TECHNOPARK Maroc (MITC) et d’ALX Ventures.</dd>
+      </dl>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="case-golfe" aria-labelledby="case-golfe-title">
+    <div class="case-modal-inner">
+      <button type="button" class="case-close" aria-label="Fermer">×</button>
+      <h2 id="case-golfe-title">Programmes numériques et IA — Golfe 2</h2>
+      <p class="case-meta">2024 – 2026 · <a href="https://www.dagl.tg/communes/5-commune-du-golfe-2" rel="noopener noreferrer" target="_blank">Mairie du Golfe 2</a></p>
+      <p class="case-result"><strong>Résultat.</strong> Formation IA d’août 2025 : plus de 100 jeunes. Impact Digital 2026 : plus de 180 apprenants formés, dont une classe IA de 30 personnes dédiée à la mairie. Édition 2024 : plus de 150 jeunes et 32 étudiants formateurs.</p>
+      <dl>
+        <dt>Contexte</dt>
+        <dd>Programmes de compétences numériques et d’IA menés avec la mairie du Golfe 2 (2024 – 2026).</dd>
+        <dt>Rôle</dt>
+        <dd>Pilotage des formations conjointes avec la mairie. Impact Digital – Les Semaines du Bachelier, programme coordonné depuis 4 ans.</dd>
+        <dt>Actions</dt>
+        <dd>«&nbsp;100 Mamans Digitalisées&nbsp;» (mai 2025) : TikTok et Canva pour des commerçantes de marché ; formation IA (août 2025) ; édition 2026 avec une classe IA dédiée à la mairie ; édition 2024 (5 août – 4 septembre) en tant que coordinateur principal, avec l’Agence Togo Digital, Group Vivendi Africa et NETIS Group.</dd>
+      </dl>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="case-social" aria-labelledby="case-social-title">
+    <div class="case-modal-inner">
+      <button type="button" class="case-close" aria-label="Fermer">×</button>
+      <h2 id="case-social-title">Comptes Instagram et TikTok de LBS, de zéro</h2>
+      <p class="case-meta">Depuis 2021 · Lomé Business School</p>
+      <p class="case-result"><strong>Résultat.</strong> Croissance de +50&nbsp;% des indicateurs des réseaux de l’école en 6 mois : abonnés, taux d’engagement et portée des publications. Les chiffres par réseau ne sont pas détaillés dans le CV.</p>
+      <dl>
+        <dt>Contexte</dt>
+        <dd>Animation des réseaux sociaux de l’école et conception des supports de communication.</dd>
+        <dt>Rôle</dt>
+        <dd>En 2021, Chargé IT &amp; Community Manager : création des comptes Instagram et TikTok, animation de Facebook et LinkedIn. Depuis 2022, pilotage de la stratégie et d’une équipe étudiante.</dd>
+        <dt>Actions</dt>
+        <dd>Mise en place des comptes, conception des visuels, coordination d’une équipe étudiante (TikTok, Instagram, LinkedIn, Facebook, WhatsApp), analyse des performances et ajustement de la stratégie.</dd>
+      </dl>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="case-emba" aria-labelledby="case-emba-title">
+    <div class="case-modal-inner">
+      <button type="button" class="case-close" aria-label="Fermer">×</button>
+      <h2 id="case-emba-title">Executive MBA</h2>
+      <p class="case-meta">Depuis 2024 · LBS &amp; Eklore Ed (France)</p>
+      <p class="case-result"><strong>Résultat.</strong> La cohorte 2025 compte 10 dirigeants issus de secteurs variés.</p>
+      <dl>
+        <dt>Rôle</dt>
+        <dd>Responsable du programme : recrutement, suivi des apprenants et coordination de la formation avec des professeurs internationaux et locaux.</dd>
+      </dl>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="case-kreacity" aria-labelledby="case-kreacity-title">
+    <div class="case-modal-inner">
+      <button type="button" class="case-close" aria-label="Fermer">×</button>
+      <h2 id="case-kreacity-title">Incubateur LBS KREACITY</h2>
+      <p class="case-meta">Depuis 2022 · KREACITY</p>
+      <p class="case-result"><strong>Résultat.</strong> 3 projets mis sur le marché ; équipes étudiantes lauréates de Google CSquared Woézon, Le Flambeau – Smart Junior Entreprise et Togo IT Days.</p>
+      <dl>
+        <dt>Rôle</dt>
+        <dd>Accompagnement et coaching des porteurs de projets de l’incubateur-accélérateur LBS KREACITY depuis 2022.</dd>
+      </dl>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="case-tgn" aria-labelledby="case-tgn-title">
+    <div class="case-modal-inner">
+      <button type="button" class="case-close" aria-label="Fermer">×</button>
+      <h2 id="case-tgn-title">Recherche étudiante LBS × TGN</h2>
+      <p class="case-meta">2026 · <a href="https://www.todaers.org/" rel="noopener noreferrer" target="_blank">Tod’Aers Global Network</a></p>
+      <p class="case-result"><strong>Résultat.</strong> Six articles de recherche étudiants, en cours de publication.</p>
+      <dl>
+        <dt>Actions</dt>
+        <dd>Co-pilotage de six articles : détection de deepfakes, phishing par SMS, jumeaux numériques en santé, UI/UX, intégration UEMOA-CEMAC et mutualisation logistique au Sahel.</dd>
+      </dl>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="case-tournees" aria-labelledby="case-tournees-title">
+    <div class="case-modal-inner">
+      <button type="button" class="case-close" aria-label="Fermer">×</button>
+      <h2 id="case-tournees-title">Tournées nationales d’orientation</h2>
+      <p class="case-meta">2023 – 2025 · Impact Digital</p>
+      <p class="case-result"><strong>Résultat.</strong> En mars 2024 : 15 lycées et plus de 1&nbsp;500 lycéens. Du 12 au 17 mai 2025 : 5 villes, 18 écoles et plus de 2&nbsp;500 lycéens.</p>
+      <dl>
+        <dt>Contexte</dt>
+        <dd>Tournées d’orientation dans le cadre d’Impact Digital (février 2023, mars 2024 et mai 2025). En mai 2025 : Kpalimé, Atakpamé, Sokodé, Kara et Dapaong.</dd>
+      </dl>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="case-intelo" aria-labelledby="case-intelo-title">
+    <div class="case-modal-inner">
+      <button type="button" class="case-close" aria-label="Fermer">×</button>
+      <h2 id="case-intelo-title">INTELO, SEIC et Inside LBS</h2>
+      <p class="case-meta">Depuis 2021</p>
+      <dl>
+        <dt>INTELO</dt>
+        <dd>Chaque année depuis 2021 : plus de 350 étudiants de toutes les universités de Lomé, devant plus de 50 entreprises.</dd>
+        <dt>SEIC</dt>
+        <dd>Depuis 2022 : coachs et experts du Togo, du Bénin, de Côte d’Ivoire, du Sénégal, de France, de Belgique et de Guinée.</dd>
+        <dt>Inside LBS</dt>
+        <dd>Journée portes ouvertes «&nbsp;Inside LBS&nbsp;», mars 2025.</dd>
+      </dl>
+    </div>
+  </dialog>
+
   <div class="lightbox" id="lightbox" hidden>
     <button type="button" class="lb-btn lb-close" data-lb="close">Fermer</button>
     <button type="button" class="lb-btn lb-prev" data-lb="prev" aria-label="Image précédente">Préc.</button>
@@ -1205,157 +903,6 @@
     <p></p>
   </div>
 
-  <script>
-    (function () {
-      var navBox = document.getElementById("nav-toggle");
-      document.querySelectorAll(".site-nav a").forEach(function (link) {
-        link.addEventListener("click", function () {
-          if (navBox) navBox.checked = false;
-        });
-      });
-
-      var reveals = document.querySelectorAll(".reveal");
-      if ("IntersectionObserver" in window) {
-        var io = new IntersectionObserver(function (entries) {
-          entries.forEach(function (e) {
-            if (e.isIntersecting) {
-              e.target.classList.add("is-in");
-              io.unobserve(e.target);
-            }
-          });
-        }, { threshold: 0.12 });
-        reveals.forEach(function (el) { io.observe(el); });
-      } else {
-        reveals.forEach(function (el) { el.classList.add("is-in"); });
-      }
-
-      var gal = document.getElementById("galerie");
-      var craiovaGal = document.getElementById("craiova-galerie");
-      var toggle = document.getElementById("gallery-toggle");
-      var lb = document.getElementById("lightbox");
-      var lbImg = lb.querySelector("img");
-      var lbCap = lb.querySelector("p");
-      var items = [];
-      var idx = 0;
-      var activeScope = gal;
-
-      var filters = document.querySelectorAll(".gal-filter");
-      var activeFilter = "tous";
-
-      function isShown(btn) {
-        if (btn.classList.contains("gal-hide")) return false;
-        if (activeFilter === "tous" && !gal.classList.contains("is-expanded") && btn.classList.contains("gallery-extra")) return false;
-        return true;
-      }
-      function visibleItems() {
-        return Array.prototype.slice.call(gal.querySelectorAll("button[data-full]")).filter(function (btn) {
-          return isShown(btn);
-        });
-      }
-      function refreshItems() { items = visibleItems(); }
-      function updateToggle() {
-        if (!toggle) return;
-        var extras = Array.prototype.slice.call(gal.querySelectorAll("button.gallery-extra")).filter(function (btn) {
-          return !btn.classList.contains("gal-hide");
-        });
-        var needToggle = activeFilter === "tous" && extras.length > 0;
-        toggle.hidden = !needToggle;
-        if (!needToggle) {
-          gal.classList.remove("is-expanded");
-          toggle.setAttribute("aria-expanded", "false");
-          toggle.textContent = toggle.getAttribute("data-more") || "Voir plus";
-        }
-      }
-      function applyFilter(key) {
-        activeFilter = key;
-        var all = key === "tous";
-        gal.classList.toggle("is-filtered", !all);
-        gal.classList.remove("is-expanded");
-        Array.prototype.forEach.call(gal.querySelectorAll("button[data-full]"), function (btn) {
-          var match = all || btn.getAttribute("data-theme") === key;
-          btn.classList.toggle("gal-hide", !match);
-        });
-        filters.forEach(function (b) {
-          var on = b.getAttribute("data-filter") === key;
-          b.classList.toggle("is-active", on);
-          b.setAttribute("aria-pressed", on ? "true" : "false");
-        });
-        if (toggle) {
-          toggle.setAttribute("aria-expanded", "false");
-          toggle.textContent = toggle.getAttribute("data-more") || "Voir plus";
-        }
-        updateToggle();
-        refreshItems();
-        if (lb.classList.contains("is-open")) closeLb();
-      }
-      filters.forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          applyFilter(btn.getAttribute("data-filter") || "tous");
-        });
-      });
-
-      if (toggle && gal) {
-        toggle.addEventListener("click", function () {
-          var open = !gal.classList.contains("is-expanded");
-          gal.classList.toggle("is-expanded", open);
-          toggle.setAttribute("aria-expanded", open ? "true" : "false");
-          toggle.textContent = open ? (toggle.getAttribute("data-less") || "Voir moins") : (toggle.getAttribute("data-more") || "Voir plus");
-          refreshItems();
-          if (open) {
-            var first = gal.querySelector(".gallery-extra:not(.gal-hide)");
-            if (first) first.focus();
-          } else {
-            toggle.focus();
-            if (lb.classList.contains("is-open")) closeLb();
-          }
-        });
-      }
-
-      function openAt(i) {
-        if (!items.length) refreshItems();
-        idx = (i + items.length) % items.length;
-        var btn = items[idx];
-        lbImg.src = btn.getAttribute("data-full");
-        lbImg.alt = btn.querySelector("img").alt || "";
-        lbCap.textContent = btn.getAttribute("data-caption") || "";
-        lb.hidden = false;
-        lb.classList.add("is-open");
-      }
-      function closeLb() {
-        lb.classList.remove("is-open");
-        lb.hidden = true;
-        lbImg.removeAttribute("src");
-      }
-      function bindLightbox(scope, filterFn) {
-        if (!scope) return;
-        scope.addEventListener("click", function (e) {
-          var btn = e.target.closest("button[data-full]");
-          if (!btn || !scope.contains(btn)) return;
-          activeScope = scope;
-          if (scope === gal) {
-            refreshItems();
-          } else {
-            items = Array.prototype.slice.call(scope.querySelectorAll("button[data-full]"));
-          }
-          var i = items.indexOf(btn);
-          if (i >= 0) openAt(i);
-        });
-      }
-      bindLightbox(gal);
-      bindLightbox(craiovaGal);
-      lb.addEventListener("click", function (e) {
-        if (e.target === lb || e.target.getAttribute("data-lb") === "close") closeLb();
-        if (e.target.getAttribute("data-lb") === "prev") openAt(idx - 1);
-        if (e.target.getAttribute("data-lb") === "next") openAt(idx + 1);
-      });
-      document.addEventListener("keydown", function (e) {
-        if (!lb.classList.contains("is-open")) return;
-        if (e.key === "Escape") closeLb();
-        if (e.key === "ArrowLeft") openAt(idx - 1);
-        if (e.key === "ArrowRight") openAt(idx + 1);
-      });
-    })();
-  </script>
-  <script src="v2.js"></script>
+  <script src="v3.js"></script>
 </body>
 </html>
